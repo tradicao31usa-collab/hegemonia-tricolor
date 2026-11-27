@@ -126,15 +126,15 @@
   <!-- Sticky Navigation Header -->
   <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-1.5 z-40 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16">
+      <div class="flex items-center justify-between h-12 md:h-16">
         <!-- Brand / Logo com Escudo Oficial do Bahia -->
-        <a href="#topo" class="flex items-center gap-3 group">
-          <div id="crestSlotNav" class="w-11 h-12 flex items-center justify-center transition-transform duration-300 group-hover:scale-105 flex-shrink-0"></div>
+        <a href="#topo" class="flex items-center gap-2.5 md:gap-3 group">
+          <div id="crestSlotNav" class="w-9 h-10 md:w-11 md:h-12 flex items-center justify-center transition-transform duration-300 group-hover:scale-105 flex-shrink-0"></div>
           <div>
-            <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-bahia-dark uppercase block leading-none">
+            <span class="font-display font-extrabold text-lg md:text-2xl tracking-tight text-bahia-dark uppercase block leading-none">
               Bora <span class="text-bahia-red">Bahêa!</span>
             </span>
-            <span class="text-[11px] font-semibold uppercase tracking-widest text-slate-500 block">
+            <span class="text-[10px] md:text-[11px] font-semibold uppercase tracking-widest text-slate-500 block">
               52x Campeão Baiano
             </span>
           </div>
@@ -150,7 +150,7 @@
         </nav>
 
         <!-- Mobile Menu Button -->
-        <button id="mobileMenuBtn" aria-label="Abrir Menu" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+        <button id="mobileMenuBtn" aria-label="Abrir Menu" class="md:hidden p-1.5 md:p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path id="menuIconOpen" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"></path>
             <path id="menuIconClose" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M6 18L18 6M6 6l12 12"></path>
@@ -177,57 +177,57 @@
     <div class="absolute -top-24 -right-24 w-96 h-96 bg-bahia-red/20 rounded-full blur-3xl pointer-events-none"></div>
     <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-400/20 rounded-full blur-3xl pointer-events-none"></div>
 
-    <div id="hegemonia" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative z-10">
+    <div id="hegemonia" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-16 lg:py-20 relative z-10">
       <!-- Top Badge -->
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm mb-6">
-        <span class="w-2.5 h-2.5 rounded-full bg-bahia-red animate-pulse"></span>
-        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-blue-100">
-          Desde 1931 • O Maior Campeão do Estado da Bahia
+      <div class="inline-flex items-center gap-2 px-3 py-1 md:px-3.5 md:py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm mb-3 md:mb-6">
+        <span class="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-bahia-red animate-pulse"></span>
+        <span class="text-[11px] md:text-sm font-bold uppercase tracking-wider text-blue-100">
+          O Maior Campeão do Estado da Bahia
         </span>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-8 lg:gap-10 items-center">
         <!-- Left Column: Crest, Title & Big Numbers -->
-        <div class="lg:col-span-7 space-y-6">
-          <div class="flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-6">
+        <div class="lg:col-span-7 space-y-3.5 md:space-y-6">
+          <div class="flex flex-row items-center gap-3.5 md:gap-6">
             <!-- Escudo Oficial em Destaque no Hero (sem círculo extra, com as duas estrelas) -->
-            <div id="crestSlotHero" class="w-28 h-32 sm:w-32 sm:h-36 flex items-center justify-center flex-shrink-0 drop-shadow-xl"></div>
+            <div id="crestSlotHero" class="w-16 h-20 md:w-32 md:h-36 flex items-center justify-center flex-shrink-0 drop-shadow-xl"></div>
 
-            <h1 class="font-display font-black text-4xl sm:text-6xl lg:text-7xl uppercase tracking-tight leading-[0.95]">
+            <h1 class="font-display font-black text-3xl md:text-6xl lg:text-7xl uppercase tracking-tight leading-[0.95]">
               A Soberania <br>
               <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-blue-100 to-blue-200">Azul, Vermelha</span> <br>
               <span class="text-bahia-red drop-shadow-sm">e Branca.</span>
             </h1>
           </div>
 
-          <p class="text-base sm:text-lg text-blue-100/90 max-w-2xl leading-relaxed">
+          <p class="text-sm md:text-lg text-blue-100/90 max-w-2xl leading-snug md:leading-relaxed">
             Fundado em 1º de janeiro de 1931, o <strong class="text-white">Esporte Clube Bahia</strong> precisou de poucos anos para transformar a história do Campeonato Baiano. Mesmo entrando na disputa 26 edições após o início do torneio (1905), o Esquadrão construiu uma vantagem avassaladora de <strong class="text-white">22 títulos sobre o segundo colocado</strong>.
           </p>
 
           <!-- Key KPI Cards (Sem vice-campeonatos do Bahia) -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 pt-2 max-w-2xl">
+          <div class="grid grid-cols-2 gap-2.5 md:gap-5 pt-1 md:pt-2 max-w-2xl">
             <!-- 52 Títulos -->
-            <div class="bg-white text-slate-900 rounded-2xl p-5 sm:p-6 shadow-xl border-b-4 border-bahia-red">
-              <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-bahia-blue">Títulos Estaduais</div>
-              <div class="font-display font-black text-5xl sm:text-6xl text-bahia-dark leading-none my-1.5">52</div>
-              <div class="text-xs sm:text-sm font-semibold text-slate-500">Líder absoluto (1931 a 2026)</div>
+            <div class="bg-white text-slate-900 rounded-xl md:rounded-2xl p-3 md:p-6 shadow-xl border-b-4 border-bahia-red">
+              <div class="text-[10px] md:text-sm font-bold uppercase tracking-wider text-bahia-blue">Títulos Estaduais</div>
+              <div class="font-display font-black text-3xl md:text-6xl text-bahia-dark leading-none my-0.5 md:my-1.5">52</div>
+              <div class="text-[11px] md:text-sm font-semibold text-slate-500 leading-tight">Líder absoluto (1931 a 2026)</div>
             </div>
 
             <!-- Vantagem +22 -->
-            <div class="bg-bahia-red text-white rounded-2xl p-5 sm:p-6 shadow-xl border-b-4 border-red-900">
-              <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-red-100">Vantagem no Topo</div>
-              <div class="font-display font-black text-5xl sm:text-6xl leading-none my-1.5">+22</div>
-              <div class="text-xs sm:text-sm font-semibold text-red-100">Taças à frente do 2º colocado</div>
+            <div class="bg-bahia-red text-white rounded-xl md:rounded-2xl p-3 md:p-6 shadow-xl border-b-4 border-red-900">
+              <div class="text-[10px] md:text-sm font-bold uppercase tracking-wider text-red-100">Vantagem no Topo</div>
+              <div class="font-display font-black text-3xl md:text-6xl leading-none my-0.5 md:my-1.5">+22</div>
+              <div class="text-[11px] md:text-sm font-semibold text-red-100 leading-tight">Taças à frente do 2º colocado</div>
             </div>
           </div>
 
           <!-- CTA Buttons -->
-          <div class="flex flex-wrap gap-3 pt-2">
-            <a href="#corrida" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-bahia-dark font-bold text-sm sm:text-base hover:bg-blue-50 transition-all shadow-lg">
-              <svg class="w-5 h-5 text-bahia-red" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/></svg>
+          <div class="flex flex-wrap gap-2 md:gap-3 pt-1 md:pt-2">
+            <a href="#corrida" class="inline-flex items-center justify-center gap-1.5 md:gap-2 px-4 py-2.5 md:px-6 md:py-3.5 rounded-xl bg-white text-bahia-dark font-bold text-xs md:text-base hover:bg-blue-50 transition-all shadow-lg">
+              <svg class="w-4 h-4 md:w-5 md:h-5 text-bahia-red" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/></svg>
               Ver Corrida Histórica
             </a>
-            <a href="#explorador" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-bahia-blue/60 border border-white/30 text-white font-bold text-sm sm:text-base hover:bg-bahia-blue transition-all">
+            <a href="#explorador" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 md:px-6 md:py-3.5 rounded-xl bg-bahia-blue/60 border border-white/30 text-white font-bold text-xs md:text-base hover:bg-bahia-blue transition-all">
               Explorar os 52 Títulos
             </a>
           </div>
@@ -235,19 +235,19 @@
 
         <!-- Right Column: Visual Direct Comparison Ranking -->
         <div class="lg:col-span-5">
-          <div class="bg-white text-slate-900 rounded-3xl p-6 sm:p-7 shadow-2xl border border-slate-100">
-            <div class="flex items-center justify-between mb-5 pb-4 border-b border-slate-100">
+          <div class="bg-white text-slate-900 rounded-2xl md:rounded-3xl p-4 md:p-7 shadow-2xl border border-slate-100">
+            <div class="flex items-center justify-between mb-3 pb-2.5 md:mb-5 md:pb-4 border-b border-slate-100">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-bahia-red">Raio-X do Baianão (1905–2026)</span>
-                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-bahia-dark uppercase">Ranking Geral de Títulos</h2>
+                <span class="text-[10px] md:text-xs font-bold uppercase tracking-wider text-bahia-red">Raio-X do Baianão (1905–2026)</span>
+                <h2 class="font-display font-extrabold text-xl md:text-3xl text-bahia-dark uppercase">Ranking Geral de Títulos</h2>
               </div>
-              <span class="px-3 py-1 rounded-lg bg-bahia-light text-bahia-blue font-bold text-xs">
+              <span class="px-2.5 py-0.5 md:px-3 md:py-1 rounded-lg bg-bahia-light text-bahia-blue font-bold text-[11px] md:text-xs">
                 Oficial FBF
               </span>
             </div>
 
             <!-- Horizontal Comparison Bars -->
-            <div class="space-y-4">
+            <div class="space-y-2.5 md:space-y-4">
               <!-- 1. Bahia (52 títulos) -->
               <div class="p-3.5 rounded-2xl bg-gradient-to-r from-bahia-blue to-bahia-dark text-white shadow-md">
                 <div class="flex items-center justify-between mb-1.5">
@@ -340,60 +340,60 @@
   <!-- =====================================================================
        2. CORRIDA HISTÓRICA DE TÍTULOS (BARRA EVOLUTIVA ANIMADA)
        ===================================================================== -->
-  <section id="corrida" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="mb-8 sm:mb-10 flex flex-col sm:flex-row sm:items-center gap-4">
-      <div id="crestSlotRaceHeader" class="w-14 h-16 flex items-center justify-center flex-shrink-0 drop-shadow-sm"></div>
+  <section id="corrida" class="py-7 md:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-4 md:mb-10 flex flex-row items-center gap-3 md:gap-4">
+      <div id="crestSlotRaceHeader" class="w-10 h-11 md:w-14 md:h-16 flex items-center justify-center flex-shrink-0 drop-shadow-sm"></div>
       <div>
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bahia-light text-bahia-blue text-xs font-bold uppercase tracking-wider mb-2">
+        <div class="inline-flex items-center gap-2 px-2.5 py-0.5 md:px-3 md:py-1 rounded-full bg-bahia-light text-bahia-blue text-[10px] md:text-xs font-bold uppercase tracking-wider mb-1 md:mb-2">
           Linha do Tempo Interativa • 1905 a 2026
         </div>
-        <h2 class="font-display font-black text-3xl sm:text-5xl text-bahia-dark uppercase tracking-tight">
+        <h2 class="font-display font-black text-2xl md:text-5xl text-bahia-dark uppercase tracking-tight">
           Corrida Histórica de Títulos
         </h2>
-        <p class="text-slate-600 text-sm sm:text-base max-w-3xl mt-1">
+        <p class="text-slate-600 text-xs md:text-base max-w-3xl mt-0.5 md:mt-1">
           Acompanhe edição por edição como o Bahia entrou na disputa em <strong>1931</strong>, assumiu a liderança isolada em <strong>1948</strong> e disparou rumo aos <strong>52 títulos estaduais em 2026</strong>.
         </p>
       </div>
     </div>
 
     <!-- Interactive Bar Chart Race Card -->
-    <div class="bg-white rounded-3xl shadow-card border border-slate-200/80 p-5 sm:p-7 lg:p-8">
+    <div class="bg-white rounded-2xl md:rounded-3xl shadow-card border border-slate-200/80 p-3 md:p-7 lg:p-8">
       <!-- Controls Row -->
-      <div class="flex flex-wrap items-center justify-between gap-3 pb-5 mb-5 border-b border-slate-100">
+      <div class="flex flex-wrap items-center justify-between gap-2 md:gap-3 pb-2.5 mb-2.5 md:pb-5 md:mb-5 border-b border-slate-100">
         <!-- Playback Buttons -->
-        <div class="flex flex-wrap items-center gap-2">
-          <button id="racePlayBtn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-bahia-blue hover:bg-bahia-dark text-white font-bold text-sm transition-all shadow-sm">
-            <svg id="playIcon" class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+        <div class="flex flex-wrap items-center gap-1.5 md:gap-2">
+          <button id="racePlayBtn" type="button" class="inline-flex items-center gap-1.5 md:gap-2 px-3 py-1.5 md:px-5 md:py-2.5 rounded-lg md:rounded-xl bg-bahia-blue hover:bg-bahia-dark text-white font-bold text-xs md:text-sm transition-all shadow-sm">
+            <svg id="playIcon" class="w-3.5 h-3.5 md:w-4 md:h-4" fill="currentColor" viewBox="0 0 20 20">
               <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/>
             </svg>
-            <svg id="pauseIcon" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 20 20">
+            <svg id="pauseIcon" class="w-3.5 h-3.5 md:w-4 md:h-4 hidden" fill="currentColor" viewBox="0 0 20 20">
               <path d="M5.75 3a.75.75 0 00-.75.75v12.5c0 .414.336.75.75.75h1.5a.75.75 0 00.75-.75V3.75A.75.75 0 007.25 3h-1.5zM12.75 3a.75.75 0 00-.75.75v12.5c0 .414.336.75.75.75h1.5a.75.75 0 00.75-.75V3.75a.75.75 0 00-.75-.75h-1.5z"/>
             </svg>
             <span id="racePlayLabel">Rever Corrida</span>
           </button>
 
-          <button id="raceRestartBtn" type="button" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition-colors">
+          <button id="raceRestartBtn" type="button" class="px-2.5 py-1.5 md:px-4 md:py-2.5 rounded-lg md:rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs md:text-sm transition-colors">
             Reiniciar (1905)
           </button>
 
-          <button id="raceJump1931Btn" type="button" class="px-4 py-2.5 rounded-xl bg-bahia-light hover:bg-blue-100 text-bahia-blue font-bold text-sm transition-colors">
+          <button id="raceJump1931Btn" type="button" class="px-2.5 py-1.5 md:px-4 md:py-2.5 rounded-lg md:rounded-xl bg-bahia-light hover:bg-blue-100 text-bahia-blue font-bold text-xs md:text-sm transition-colors">
             Ir para 1931 ★
           </button>
         </div>
 
         <!-- Speed Controls -->
-        <div class="flex items-center gap-1.5">
-          <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mr-1">Velocidade:</span>
-          <button type="button" data-speed="800" class="speed-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">0.5x</button>
-          <button type="button" data-speed="400" class="speed-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-bahia-red text-white shadow-sm transition-colors">1x (0,4s)</button>
-          <button type="button" data-speed="200" class="speed-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">2x</button>
+        <div class="flex items-center gap-1 md:gap-1.5">
+          <span class="text-[10px] md:text-xs font-bold uppercase tracking-wider text-slate-400 mr-0.5 md:mr-1">Velocidade:</span>
+          <button type="button" data-speed="800" class="speed-btn px-2 py-1 md:px-3 md:py-1.5 rounded-md md:rounded-lg text-[11px] md:text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">0.5x</button>
+          <button type="button" data-speed="400" class="speed-btn px-2 py-1 md:px-3 md:py-1.5 rounded-md md:rounded-lg text-[11px] md:text-xs font-bold bg-bahia-red text-white shadow-sm transition-colors">1x (0,4s)</button>
+          <button type="button" data-speed="200" class="speed-btn px-2 py-1 md:px-3 md:py-1.5 rounded-md md:rounded-lg text-[11px] md:text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">2x</button>
         </div>
       </div>
 
       <!-- Draggable Year Timeline Slider -->
-      <div class="mb-6">
+      <div class="mb-2.5 md:mb-6">
         <input id="raceSlider" type="range" min="0" max="122" value="122" class="race-slider" aria-label="Linha do tempo de 1905 a 2026">
-        <div class="flex justify-between text-[11px] font-bold text-slate-400 mt-1.5 px-0.5">
+        <div class="flex justify-between text-[10px] md:text-[11px] font-bold text-slate-400 mt-1 md:mt-1.5 px-0.5">
           <span>1905</span>
           <span class="text-bahia-blue">1931 (Bahia)</span>
           <span>1950</span>
@@ -404,24 +404,28 @@
       </div>
 
       <!-- Race Stage: Bars + Big Year Counter -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-2.5 md:gap-6 items-center">
         <!-- Horizontal Animated Bars -->
-        <div id="raceBarsContainer" class="lg:col-span-8 space-y-2.5 min-h-[290px] flex flex-col justify-center">
+        <div id="raceBarsContainer" class="lg:col-span-8 space-y-1 md:space-y-2.5 md:min-h-[290px] flex flex-col justify-center">
           <!-- Rendered dynamically by JS -->
         </div>
 
         <!-- Big Current Year & Edition Context -->
-        <div class="lg:col-span-4 bg-slate-50 border border-slate-200/80 rounded-2xl p-5 sm:p-6 flex flex-col justify-center items-start lg:items-end lg:text-right">
-          <span class="text-xs font-bold uppercase tracking-widest text-slate-400">Edição Atual</span>
-          <div id="raceYearDisplay" class="font-display font-black text-6xl sm:text-7xl lg:text-8xl text-bahia-dark leading-none my-1 tracking-tight">
-            2026
+        <div class="order-first lg:order-last lg:col-span-4 bg-slate-50 border border-slate-200/80 rounded-xl md:rounded-2xl p-2.5 md:p-6 flex flex-row lg:flex-col justify-between lg:justify-center items-center lg:items-end lg:text-right gap-3 md:gap-0">
+          <div class="flex-shrink-0">
+            <span class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-slate-400 block">Edição Atual</span>
+            <div id="raceYearDisplay" class="font-display font-black text-4xl md:text-7xl lg:text-8xl text-bahia-dark leading-none md:my-1 tracking-tight">
+              2026
+            </div>
           </div>
-          <div id="raceEditionBadge" class="inline-block px-3 py-1 rounded-lg bg-bahia-red text-white font-bold text-xs sm:text-sm mb-2 shadow-sm">
-            Campeão 2026: Bahia
+          <div class="min-w-0 flex-1 lg:flex-initial">
+            <div id="raceEditionBadge" class="inline-block px-2 py-0.5 md:px-3 md:py-1 rounded-md md:rounded-lg bg-bahia-red text-white font-bold text-[11px] md:text-sm mb-1 md:mb-2 shadow-sm">
+              Campeão 2026: Bahia
+            </div>
+            <p id="raceMilestoneNote" class="text-[11px] md:text-sm text-slate-600 leading-snug md:leading-relaxed line-clamp-2 md:line-clamp-none">
+              52º título — Bicampeão Baiano (2025–2026), abrindo +22 taças de vantagem!
+            </p>
           </div>
-          <p id="raceMilestoneNote" class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            52º título — Bicampeão Baiano (2025–2026), abrindo +22 taças de vantagem!
-          </p>
         </div>
       </div>
     </div>
@@ -430,48 +434,48 @@
   <!-- =====================================================================
        3. SEQUÊNCIAS HISTÓRICAS (CARDS INTERATIVOS)
        ===================================================================== -->
-  <section id="sequencias" class="py-14 sm:py-20 bg-white border-y border-slate-200/80">
+  <section id="sequencias" class="py-7 md:py-20 bg-white border-y border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="mb-8 sm:mb-10">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-50 text-bahia-red text-xs font-bold uppercase tracking-wider mb-2">
+      <div class="mb-4 md:mb-10">
+        <div class="inline-flex items-center gap-2 px-2.5 py-0.5 md:px-3 md:py-1 rounded-full bg-red-50 text-bahia-red text-[10px] md:text-xs font-bold uppercase tracking-wider mb-1 md:mb-2">
           Dinastias do Esquadrão
         </div>
-        <h2 class="font-display font-black text-3xl sm:text-5xl text-bahia-dark uppercase tracking-tight">
+        <h2 class="font-display font-black text-2xl md:text-5xl text-bahia-dark uppercase tracking-tight">
           Sequências Históricas
         </h2>
-        <p class="text-slate-600 text-sm sm:text-base max-w-3xl mt-1">
+        <p class="text-slate-600 text-xs md:text-base max-w-3xl mt-0.5 md:mt-1">
           Toque nos cards abaixo para expandir cada ano e relembrar os vice-campeões das maiores séries de títulos consecutivos do Bahia no Campeonato Baiano.
         </p>
       </div>
 
       <!-- Grid rendered dynamically by renderSequences() -->
-      <div id="sequencesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-start"></div>
+      <div id="sequencesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 items-start"></div>
     </div>
   </section>
 
   <!-- =====================================================================
        4. EXPLORADOR E TABELA FILTRÁVEL DE CONQUISTAS (52 TÍTULOS)
        ===================================================================== -->
-  <section id="explorador" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="mb-8">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bahia-light text-bahia-blue text-xs font-bold uppercase tracking-wider mb-2">
+  <section id="explorador" class="py-7 md:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-4 md:mb-8">
+      <div class="inline-flex items-center gap-2 px-2.5 py-0.5 md:px-3 md:py-1 rounded-full bg-bahia-light text-bahia-blue text-[10px] md:text-xs font-bold uppercase tracking-wider mb-1 md:mb-2">
         Almanaque Completo • 1931 a 2026
       </div>
-      <h2 class="font-display font-black text-3xl sm:text-5xl text-bahia-dark uppercase tracking-tight">
+      <h2 class="font-display font-black text-2xl md:text-5xl text-bahia-dark uppercase tracking-tight">
         Explorador das 52 Conquistas
       </h2>
-      <p class="text-slate-600 text-sm sm:text-base max-w-3xl mt-1">
+      <p class="text-slate-600 text-xs md:text-base max-w-3xl mt-0.5 md:mt-1">
         Filtre todos os 52 títulos estaduais do Esporte Clube Bahia por década e confira os vice-campeões de cada edição.
       </p>
     </div>
 
     <!-- Filter Controls Bar (Apenas busca por Década) -->
-    <div class="bg-white rounded-3xl shadow-card border border-slate-200/80 p-5 sm:p-6 mb-6">
-      <div class="flex flex-col sm:flex-row sm:items-end gap-3.5">
+    <div class="bg-white rounded-2xl md:rounded-3xl shadow-card border border-slate-200/80 p-3 md:p-6 mb-3 md:mb-6">
+      <div class="flex flex-row items-end gap-2 md:gap-3.5">
         <!-- Decade Filter -->
         <div class="flex-1 max-w-md">
-          <label for="filterDecade" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Década</label>
-          <select id="filterDecade" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-800 focus:border-bahia-blue focus:bg-white focus:outline-none">
+          <label for="filterDecade" class="block text-[10px] md:text-xs font-bold uppercase tracking-wider text-slate-500 mb-1 md:mb-1.5">Década</label>
+          <select id="filterDecade" class="w-full rounded-lg md:rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-1.5 md:px-3.5 md:py-2.5 text-xs md:text-sm font-semibold text-slate-800 focus:border-bahia-blue focus:bg-white focus:outline-none">
             <option value="ALL">Todas as décadas</option>
             <option value="1930">Anos 1930</option>
             <option value="1940">Anos 1940</option>
@@ -487,22 +491,22 @@
         </div>
 
         <!-- Reset Button -->
-        <div class="sm:w-auto">
-          <button id="resetFiltersBtn" type="button" class="w-full sm:w-auto py-2.5 px-5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs uppercase tracking-wider transition-colors">
+        <div class="w-auto">
+          <button id="resetFiltersBtn" type="button" class="py-1.5 px-3 md:py-2.5 md:px-5 rounded-lg md:rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-[11px] md:text-xs uppercase tracking-wider transition-colors">
             Limpar
           </button>
         </div>
       </div>
 
-      <div class="mt-4 pt-3.5 border-t border-slate-100 flex items-center justify-between">
-        <div id="titlesCounterBadge" class="text-xs sm:text-sm font-semibold text-slate-600">
+      <div class="mt-2.5 pt-2 md:mt-4 md:pt-3.5 border-t border-slate-100 flex items-center justify-between">
+        <div id="titlesCounterBadge" class="text-[11px] md:text-sm font-semibold text-slate-600">
           Exibindo <span class="text-bahia-red font-extrabold">52</span> conquistas estaduais do Bahia
         </div>
       </div>
     </div>
 
     <!-- Titles Table / Mobile Cards Container -->
-    <div class="bg-white rounded-3xl shadow-card border border-slate-200/80 overflow-hidden">
+    <div class="bg-white rounded-2xl md:rounded-3xl shadow-card border border-slate-200/80 overflow-hidden">
       <!-- Desktop Table Header -->
       <div class="hidden md:grid md:grid-cols-12 gap-4 px-6 py-3.5 bg-bahia-dark text-white text-xs font-bold uppercase tracking-wider">
         <div class="col-span-1">#</div>
@@ -520,25 +524,25 @@
   <!-- =====================================================================
        5. ARTILHEIROS TRICOLORES NO BAIANÃO
        ===================================================================== -->
-  <section id="artilheiros" class="py-14 sm:py-20 bg-white border-y border-slate-200/80">
+  <section id="artilheiros" class="py-7 md:py-20 bg-white border-y border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-2.5 md:gap-4 mb-4 md:mb-8">
         <div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bahia-light text-bahia-blue text-xs font-bold uppercase tracking-wider mb-2">
+          <div class="inline-flex items-center gap-2 px-2.5 py-0.5 md:px-3 md:py-1 rounded-full bg-bahia-light text-bahia-blue text-[10px] md:text-xs font-bold uppercase tracking-wider mb-1 md:mb-2">
             Matadores do Esquadrão
           </div>
-          <h2 class="font-display font-black text-3xl sm:text-5xl text-bahia-dark uppercase tracking-tight">
+          <h2 class="font-display font-black text-2xl md:text-5xl text-bahia-dark uppercase tracking-tight">
             Artilheiros Tricolores no Baianão
           </h2>
-          <p class="mt-2 inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 border border-slate-200/80 text-xs sm:text-sm font-medium text-slate-700">
+          <p class="mt-1.5 md:mt-2 inline-flex items-center gap-2 px-2.5 py-1 md:px-3 md:py-1.5 rounded-lg md:rounded-xl bg-slate-100 border border-slate-200/80 text-[11px] md:text-sm font-medium text-slate-700">
             Sem dados oficiais na história do campeonato: 1932–1934, 1936, 1937, 1952, 1954, 1958 e 1960–1963.
           </p>
         </div>
 
         <!-- Search & Sort Controls -->
-        <div class="flex flex-col sm:flex-row gap-2.5 w-full md:w-auto">
-          <input id="scorerSearchInput" type="text" placeholder="Buscar artilheiro ou ano..." class="rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-medium text-slate-800 placeholder-slate-400 focus:border-bahia-blue focus:bg-white focus:outline-none sm:w-56">
-          <select id="scorerSortSelect" class="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-800 focus:border-bahia-blue focus:bg-white focus:outline-none">
+        <div class="flex flex-row gap-2 md:gap-2.5 w-full md:w-auto">
+          <input id="scorerSearchInput" type="text" placeholder="Buscar artilheiro ou ano..." class="flex-1 min-w-0 rounded-lg md:rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 md:px-4 md:py-2.5 text-xs md:text-sm font-medium text-slate-800 placeholder-slate-400 focus:border-bahia-blue focus:bg-white focus:outline-none md:w-56">
+          <select id="scorerSortSelect" class="rounded-lg md:rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-1.5 md:px-3.5 md:py-2.5 text-xs md:text-sm font-semibold text-slate-800 focus:border-bahia-blue focus:bg-white focus:outline-none">
             <option value="year_desc">Mais recentes</option>
             <option value="year_asc">Mais antigos</option>
             <option value="goals_desc">Mais gols</option>
@@ -547,12 +551,12 @@
       </div>
 
       <!-- Dynamic Scorers Grid -->
-      <div id="scorersGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="scorersGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 md:gap-4"></div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="bg-bahia-dark text-white pt-12 pb-8">
+  <footer class="bg-bahia-dark text-white pt-6 pb-5 md:pt-12 md:pb-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
         <div>
@@ -1053,19 +1057,19 @@
             const pct = Number(((item.titles / maxTitles) * 100).toFixed(2));
 
             return `
-              <div class="race-row p-2.5 rounded-2xl ${isBahia ? "bg-bahia-light/90 border border-bahia-blue/30 shadow-sm" : "bg-slate-50 border border-slate-100"}">
-                <div class="flex items-center justify-between text-xs sm:text-sm mb-1.5">
-                  <div class="flex items-center gap-2 min-w-0">
-                    <span class="w-5 h-5 rounded-full ${isBahia ? "bg-bahia-blue text-white" : "bg-slate-200 text-slate-700"} font-display font-bold text-xs flex items-center justify-center flex-shrink-0">
+              <div class="race-row px-2 py-1.5 md:p-2.5 rounded-xl md:rounded-2xl ${isBahia ? "bg-bahia-light/90 border border-bahia-blue/30 shadow-sm" : "bg-slate-50 border border-slate-100"}">
+                <div class="flex items-center justify-between text-[11px] md:text-sm mb-1 md:mb-1.5">
+                  <div class="flex items-center gap-1.5 md:gap-2 min-w-0">
+                    <span class="w-4 h-4 md:w-5 md:h-5 rounded-full ${isBahia ? "bg-bahia-blue text-white" : "bg-slate-200 text-slate-700"} font-display font-bold text-[10px] md:text-xs flex items-center justify-center flex-shrink-0">
                       ${pos + 1}º
                     </span>
                     <span class="${style.text} truncate">${style.label}</span>
                   </div>
-                  <span class="font-display font-black text-lg sm:text-xl ${isBahia ? "text-bahia-red" : "text-slate-700"} flex-shrink-0 ml-2">
-                    ${item.titles} <span class="text-[11px] font-sans font-semibold text-slate-500">${item.titles === 1 ? "título" : "títulos"}</span>
+                  <span class="font-display font-black text-sm md:text-xl ${isBahia ? "text-bahia-red" : "text-slate-700"} flex-shrink-0 ml-2">
+                    ${item.titles} <span class="text-[10px] md:text-[11px] font-sans font-semibold text-slate-500">${item.titles === 1 ? "título" : "títulos"}</span>
                   </span>
                 </div>
-                <div class="w-full h-3 bg-slate-200/80 rounded-full overflow-hidden">
+                <div class="w-full h-1.5 md:h-3 bg-slate-200/80 rounded-full overflow-hidden">
                   <div class="race-bar-fill h-full ${isBahia ? "bg-gradient-to-r from-bahia-blue to-bahia-red" : style.color} rounded-full" style="width: ${pct}%"></div>
                 </div>
               </div>
@@ -1130,46 +1134,46 @@
         const yearsMarkup = seq.years
           .map(
             (y) => `
-              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 text-xs">
-                <div class="flex items-center justify-between font-bold text-bahia-dark mb-1">
-                  <span class="font-display text-base text-bahia-red">${y.year}</span>
-                  <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-600">Vice: ${y.runnerUp}</span>
+              <div class="p-2 md:p-3 rounded-lg md:rounded-xl bg-slate-50 border border-slate-200/80 text-[11px] md:text-xs">
+                <div class="flex items-center justify-between font-bold text-bahia-dark mb-0.5 md:mb-1">
+                  <span class="font-display text-sm md:text-base text-bahia-red">${y.year}</span>
+                  <span class="px-1.5 py-0.5 md:px-2 rounded bg-white border border-slate-200 text-slate-600">Vice: ${y.runnerUp}</span>
                 </div>
-                <p class="text-slate-600 leading-relaxed">${y.note}</p>
+                <p class="text-slate-600 leading-snug md:leading-relaxed">${y.note}</p>
               </div>
             `
           )
           .join("");
 
         return `
-          <article class="rounded-3xl border border-slate-200/90 bg-white shadow-card hover:shadow-card-hover transition-all overflow-hidden flex flex-col">
+          <article class="rounded-2xl md:rounded-3xl border border-slate-200/90 bg-white shadow-card hover:shadow-card-hover transition-all overflow-hidden flex flex-col">
             <button
               type="button"
               data-seq-toggle="${seq.id}"
               aria-expanded="${isDefaultOpen ? "true" : "false"}"
-              class="w-full text-left p-6 focus:outline-none group">
-              <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider ${seq.highlightColor}">
+              class="w-full text-left p-3.5 md:p-6 focus:outline-none group">
+              <div class="flex items-center justify-between gap-2 mb-1.5 md:mb-3">
+                <span class="inline-block px-2.5 py-0.5 md:px-3 md:py-1 rounded-full text-[10px] md:text-xs font-extrabold uppercase tracking-wider ${seq.highlightColor}">
                   ${seq.badge}
                 </span>
-                <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-bahia-light text-slate-600 group-hover:text-bahia-blue flex items-center justify-center transition-transform duration-200 ${isDefaultOpen ? "rotate-180" : ""}" data-seq-chevron="${seq.id}">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <span class="w-6 h-6 md:w-8 md:h-8 rounded-full bg-slate-100 group-hover:bg-bahia-light text-slate-600 group-hover:text-bahia-blue flex items-center justify-center transition-transform duration-200 ${isDefaultOpen ? "rotate-180" : ""}" data-seq-chevron="${seq.id}">
+                  <svg class="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M19 9l-7 7-7-7"/>
                   </svg>
                 </span>
               </div>
-              <h3 class="font-display font-black text-2xl sm:text-3xl text-bahia-dark uppercase tracking-tight group-hover:text-bahia-blue transition-colors">
+              <h3 class="font-display font-black text-xl md:text-3xl text-bahia-dark uppercase tracking-tight group-hover:text-bahia-blue transition-colors">
                 ${seq.title}
               </h3>
-              <p class="text-slate-600 text-sm mt-1.5 leading-relaxed">
+              <p class="text-slate-600 text-xs md:text-sm mt-1 md:mt-1.5 leading-snug md:leading-relaxed">
                 ${seq.subtitle}
               </p>
-              <div class="mt-4 text-xs font-bold text-bahia-blue uppercase tracking-wider">
+              <div class="mt-2 md:mt-4 text-[11px] md:text-xs font-bold text-bahia-blue uppercase tracking-wider">
                 ${isDefaultOpen ? "Ocultar detalhes ano a ano" : "Ver detalhes ano a ano"}
               </div>
             </button>
 
-            <div id="seq-body-${seq.id}" class="${isDefaultOpen ? "" : "hidden"} px-6 pb-6 pt-1 space-y-2.5 border-t border-slate-100">
+            <div id="seq-body-${seq.id}" class="${isDefaultOpen ? "" : "hidden"} px-3.5 pb-3.5 md:px-6 md:pb-6 pt-1 space-y-1.5 md:space-y-2.5 border-t border-slate-100">
               ${yearsMarkup}
             </div>
           </article>
@@ -1226,7 +1230,7 @@
       listBody.innerHTML = filtered
         .map(
           (t) => `
-            <div class="p-4 sm:px-6 sm:py-4 hover:bg-bahia-light/40 transition-colors">
+            <div class="p-2.5 md:px-6 md:py-4 hover:bg-bahia-light/40 transition-colors">
               <!-- Desktop Row -->
               <div class="hidden md:grid md:grid-cols-12 gap-4 items-center text-sm">
                 <div class="col-span-1 font-display font-black text-lg text-bahia-blue">${t.num}º</div>
@@ -1244,17 +1248,17 @@
               </div>
 
               <!-- Mobile Card -->
-              <div class="md:hidden space-y-2">
-                <div class="flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <span class="px-2.5 py-0.5 rounded-md bg-bahia-blue text-white font-display font-black text-sm">${t.num}º Título</span>
-                    <span class="font-display font-black text-xl text-bahia-dark">${t.year}</span>
+              <div class="md:hidden space-y-1">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-1.5">
+                    <span class="px-2 py-0.5 rounded bg-bahia-blue text-white font-display font-black text-xs">${t.num}º Título</span>
+                    <span class="font-display font-black text-base text-bahia-dark">${t.year}</span>
                   </div>
-                  <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">
+                  <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-700">
                     Vice: ${t.runnerUp}
                   </span>
                 </div>
-                <p class="text-xs text-slate-600 leading-relaxed">${t.context}</p>
+                <p class="text-[11px] text-slate-600 leading-snug">${t.context}</p>
               </div>
             </div>
           `
@@ -1302,25 +1306,27 @@
         .map((s) => {
           const isRecord = s.goals >= 27;
           return `
-            <div class="p-5 rounded-2xl border ${isRecord ? "border-bahia-red bg-red-50/30" : "border-slate-200/90 bg-slate-50/70"} hover:bg-white hover:shadow-card transition-all flex items-center justify-between gap-4">
-              <div class="min-w-0">
-                <div class="flex items-center gap-2 mb-1">
-                  <span class="px-2.5 py-0.5 rounded-md bg-bahia-dark text-white font-display font-bold text-sm">
-                    ${s.year}
-                  </span>
-                  ${isRecord ? '<span class="px-2 py-0.5 rounded-md bg-bahia-red text-white text-[10px] font-extrabold uppercase tracking-wider">Recorde do Clube</span>' : ""}
+            <div class="px-3 py-2 md:p-5 rounded-xl md:rounded-2xl border ${isRecord ? "border-bahia-red bg-red-50/30" : "border-slate-200/90 bg-slate-50/70"} hover:bg-white hover:shadow-card transition-all flex items-center justify-between gap-2.5 md:gap-4">
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center gap-1.5 md:block">
+                  <div class="flex items-center gap-1.5 md:mb-1 flex-shrink-0">
+                    <span class="px-1.5 py-0.5 md:px-2.5 rounded md:rounded-md bg-bahia-dark text-white font-display font-bold text-xs md:text-sm">
+                      ${s.year}
+                    </span>
+                    ${isRecord ? '<span class="px-1.5 py-0.5 md:px-2 rounded md:rounded-md bg-bahia-red text-white text-[9px] md:text-[10px] font-extrabold uppercase tracking-wider">Recorde do Clube</span>' : ""}
+                  </div>
+                  <h3 class="font-bold text-sm md:text-lg text-slate-900 truncate">${s.player}</h3>
                 </div>
-                <h3 class="font-bold text-base sm:text-lg text-slate-900 truncate">${s.player}</h3>
                 ${
                   s.shared
-                    ? `<p class="text-xs font-medium text-bahia-blue mt-0.5">${s.shared}</p>`
-                    : `<p class="text-xs text-slate-500 mt-0.5">Artilheiro isolado • Bahia</p>`
+                    ? `<p class="text-[11px] md:text-xs font-medium text-bahia-blue mt-0.5 truncate">${s.shared}</p>`
+                    : `<p class="text-[11px] md:text-xs text-slate-500 mt-0.5">Artilheiro isolado • Bahia</p>`
                 }
               </div>
 
-              <div class="text-right flex-shrink-0 bg-white px-3.5 py-2 rounded-xl border border-slate-200/80 shadow-sm">
-                <div class="font-display font-black text-3xl text-bahia-red leading-none">${s.goals}</div>
-                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-500 mt-0.5">gols</div>
+              <div class="text-right flex-shrink-0 bg-white px-2.5 py-1 md:px-3.5 md:py-2 rounded-lg md:rounded-xl border border-slate-200/80 shadow-sm flex md:block items-baseline gap-1">
+                <div class="font-display font-black text-xl md:text-3xl text-bahia-red leading-none">${s.goals}</div>
+                <div class="text-[9px] md:text-[10px] font-bold uppercase tracking-wider text-slate-500 md:mt-0.5">gols</div>
               </div>
             </div>
           `;
