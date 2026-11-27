@@ -445,7 +445,7 @@
       </div>
 
       <!-- Grid rendered dynamically by renderSequences() -->
-      <div id="sequencesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <div id="sequencesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-start"></div>
     </div>
   </section>
 
@@ -1039,7 +1039,7 @@
 
       if (barsContainer) {
         const topClubs = ranking.slice(0, 6);
-        const maxTitles = Math.max(1, topClubs[0]?.titles || 1);
+        const maxTitles = 52;
 
         barsContainer.innerHTML = topClubs
           .map((item, pos) => {
@@ -1050,7 +1050,7 @@
               badge: "bg-slate-100 text-slate-700"
             };
             const isBahia = item.club === "Bahia";
-            const pct = Math.max(6, Math.round((item.titles / maxTitles) * 100));
+            const pct = Number(((item.titles / maxTitles) * 100).toFixed(2));
 
             return `
               <div class="race-row p-2.5 rounded-2xl ${isBahia ? "bg-bahia-light/90 border border-bahia-blue/30 shadow-sm" : "bg-slate-50 border border-slate-100"}">
