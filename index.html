@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bora Bahêa! — A Hegemonia Tricolor no Campeonato Baiano (52 Títulos)</title>
+  <meta name="description" content="Explore os 52 títulos estaduais do Esporte Clube Bahia (1931–2026), a corrida histórica ano a ano, sequências lendárias e artilheiros do Esquadrão.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Barlow Condensed (Display/Numbers) + Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bahia: {
+              blue: '#004A99',
+              dark: '#002D62',
+              light: '#EBF3FC',
+              red: '#E30613',
+              redDark: '#B8040E',
+              bg: '#F4F7FB'
+            }
+          },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+          boxShadow: {
+            'card': '0 4px 20px -2px rgba(0, 45, 98, 0.08)',
+            'card-hover': '0 12px 28px -4px rgba(0, 74, 153, 0.16)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom scrollbar & utility refinements */
+    body {
+      background-color: #F4F7FB;
+      color: #0F172A;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Barlow Condensed', sans-serif;
+    }
+
+    /* Tricolor Accent Stripe */
+    .tricolor-stripe {
+      background: linear-gradient(90deg, #004A99 0%, #004A99 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, #E30613 66.66%, #E30613 100%);
+    }
+
+    /* Custom Range Slider for Bar Chart Race */
+    input[type="range"].race-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 10px;
+      background: #CBD5E1;
+      border-radius: 999px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"].race-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #E30613;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    input[type="range"].race-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+      background: #004A99;
+    }
+
+    input[type="range"].race-slider::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #E30613;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+    }
+
+    /* Smooth Bar Chart Race transitions */
+    .race-row {
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+    }
+
+    .race-bar-fill {
+      transition: width 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Subtle Hero Grid Pattern */
+    .hero-pattern {
+      background-color: #002D62;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+                        linear-gradient(135deg, #002D62 0%, #004A99 65%, #003570 100%);
+      background-size: 24px 24px, 100% 100%;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-bahia-red selection:text-white">
+
+  <!-- Tricolor Top Bar -->
+  <div class="h-1.5 w-full tricolor-stripe sticky top-0 z-50"></div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-1.5 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand / Logo com Escudo Oficial do Bahia -->
+        <a href="#topo" class="flex items-center gap-3 group">
+          <div id="crestSlotNav" class="w-11 h-12 flex items-center justify-center transition-transform duration-300 group-hover:scale-105 flex-shrink-0"></div>
+          <div>
+            <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-bahia-dark uppercase block leading-none">
+              Bora <span class="text-bahia-red">Bahêa!</span>
+            </span>
+            <span class="text-[11px] font-semibold uppercase tracking-widest text-slate-500 block">
+              52x Campeão Baiano
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-1 lg:gap-2">
+          <a href="#hegemonia" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-bahia-blue hover:bg-bahia-light transition-colors">Hegemonia</a>
+          <a href="#corrida" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-bahia-blue hover:bg-bahia-light transition-colors">Corrida Histórica</a>
+          <a href="#sequencias" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-bahia-blue hover:bg-bahia-light transition-colors">Sequências</a>
+          <a href="#explorador" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-bahia-blue hover:bg-bahia-light transition-colors">52 Conquistas</a>
+          <a href="#artilheiros" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-bahia-blue hover:bg-bahia-light transition-colors">Artilheiros</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" aria-label="Abrir Menu" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="menuIconOpen" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"></path>
+            <path id="menuIconClose" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+      <a href="#hegemonia" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-800 hover:bg-bahia-light hover:text-bahia-blue">1. A Hegemonia Tricolor</a>
+      <a href="#corrida" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-800 hover:bg-bahia-light hover:text-bahia-blue">2. Corrida Histórica (1905–2026)</a>
+      <a href="#sequencias" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-800 hover:bg-bahia-light hover:text-bahia-blue">3. Sequências Históricas</a>
+      <a href="#explorador" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-800 hover:bg-bahia-light hover:text-bahia-blue">4. Explorador de 52 Conquistas</a>
+      <a href="#artilheiros" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-800 hover:bg-bahia-light hover:text-bahia-blue">5. Artilheiros Tricolores</a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       1. TOPO (HERO) - A HEGEMONIA TRICOLOR
+       ===================================================================== -->
+  <section id="topo" class="hero-pattern text-white relative overflow-hidden">
+    <!-- Decorative subtle glow -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-bahia-red/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-400/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div id="hegemonia" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative z-10">
+      <!-- Top Badge -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm mb-6">
+        <span class="w-2.5 h-2.5 rounded-full bg-bahia-red animate-pulse"></span>
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-blue-100">
+          Desde 1931 • O Maior Campeão do Estado da Bahia
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <!-- Left Column: Crest, Title & Big Numbers -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-6">
+            <!-- Escudo Oficial em Destaque no Hero (sem círculo extra, com as duas estrelas) -->
+            <div id="crestSlotHero" class="w-28 h-32 sm:w-32 sm:h-36 flex items-center justify-center flex-shrink-0 drop-shadow-xl"></div>
+
+            <h1 class="font-display font-black text-4xl sm:text-6xl lg:text-7xl uppercase tracking-tight leading-[0.95]">
+              A Soberania <br>
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-blue-100 to-blue-200">Azul, Vermelha</span> <br>
+              <span class="text-bahia-red drop-shadow-sm">e Branca.</span>
+            </h1>
+          </div>
+
+          <p class="text-base sm:text-lg text-blue-100/90 max-w-2xl leading-relaxed">
+            Fundado em 1º de janeiro de 1931, o <strong class="text-white">Esporte Clube Bahia</strong> precisou de poucos anos para transformar a história do Campeonato Baiano. Mesmo entrando na disputa 26 edições após o início do torneio (1905), o Esquadrão construiu uma vantagem avassaladora de <strong class="text-white">22 títulos sobre o segundo colocado</strong>.
+          </p>
+
+          <!-- Key KPI Cards (Sem vice-campeonatos do Bahia) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 pt-2 max-w-2xl">
+            <!-- 52 Títulos -->
+            <div class="bg-white text-slate-900 rounded-2xl p-5 sm:p-6 shadow-xl border-b-4 border-bahia-red">
+              <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-bahia-blue">Títulos Estaduais</div>
+              <div class="font-display font-black text-5xl sm:text-6xl text-bahia-dark leading-none my-1.5">52</div>
+              <div class="text-xs sm:text-sm font-semibold text-slate-500">Líder absoluto (1931 a 2026)</div>
+            </div>
+
+            <!-- Vantagem +22 -->
+            <div class="bg-bahia-red text-white rounded-2xl p-5 sm:p-6 shadow-xl border-b-4 border-red-900">
+              <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-red-100">Vantagem no Topo</div>
+              <div class="font-display font-black text-5xl sm:text-6xl leading-none my-1.5">+22</div>
+              <div class="text-xs sm:text-sm font-semibold text-red-100">Taças à frente do 2º colocado</div>
+            </div>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#corrida" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-bahia-dark font-bold text-sm sm:text-base hover:bg-blue-50 transition-all shadow-lg">
+              <svg class="w-5 h-5 text-bahia-red" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/></svg>
+              Ver Corrida Histórica
+            </a>
+            <a href="#explorador" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-bahia-blue/60 border border-white/30 text-white font-bold text-sm sm:text-base hover:bg-bahia-blue transition-all">
+              Explorar os 52 Títulos
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Visual Direct Comparison Ranking -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-slate-900 rounded-3xl p-6 sm:p-7 shadow-2xl border border-slate-100">
+            <div class="flex items-center justify-between mb-5 pb-4 border-b border-slate-100">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-bahia-red">Raio-X do Baianão (1905–2026)</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-bahia-dark uppercase">Ranking Geral de Títulos</h2>
+              </div>
+              <span class="px-3 py-1 rounded-lg bg-bahia-light text-bahia-blue font-bold text-xs">
+                Oficial FBF
+              </span>
+            </div>
+
+            <!-- Horizontal Comparison Bars -->
+            <div class="space-y-4">
+              <!-- 1. Bahia (52 títulos) -->
+              <div class="p-3.5 rounded-2xl bg-gradient-to-r from-bahia-blue to-bahia-dark text-white shadow-md">
+                <div class="flex items-center justify-between mb-1.5">
+                  <div class="flex items-center gap-2.5">
+                    <!-- Mini Escudo Oficial -->
+                    <div id="crestSlotRank" class="w-8 h-9 flex items-center justify-center flex-shrink-0"></div>
+                    <span class="font-bold text-base sm:text-lg tracking-tight">Esporte Clube Bahia</span>
+                  </div>
+                  <span class="font-display font-black text-2xl sm:text-3xl">52 <span class="text-xs font-sans font-semibold uppercase text-blue-200">títulos</span></span>
+                </div>
+                <div class="w-full h-3 bg-white/20 rounded-full overflow-hidden">
+                  <div class="h-full bg-bahia-red rounded-full" style="width: 100%"></div>
+                </div>
+                <div class="flex justify-between text-[11px] text-blue-200 mt-1.5 font-medium">
+                  <span>1º título: 1931 • Último: 2026</span>
+                  <span>Líder isolado (+22)</span>
+                </div>
+              </div>
+
+              <!-- 2. Vitória (30 títulos -> 30/52 = 57.7%) -->
+              <div class="px-2">
+                <div class="flex items-center justify-between mb-1">
+                  <div class="flex items-center gap-2">
+                    <span class="w-5 h-5 rounded-full bg-slate-200 text-slate-700 font-display font-bold text-xs flex items-center justify-center">2º</span>
+                    <span class="font-semibold text-sm text-slate-800">Vitória</span>
+                  </div>
+                  <span class="font-display font-extrabold text-xl text-slate-700">30 <span class="text-xs font-sans font-normal text-slate-500">títulos</span></span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-slate-500 rounded-full" style="width: 57.7%"></div>
+                </div>
+              </div>
+
+              <!-- 3. Ypiranga (10 títulos -> 10/52 = 19.2%) -->
+              <div class="px-2">
+                <div class="flex items-center justify-between mb-1">
+                  <div class="flex items-center gap-2">
+                    <span class="w-5 h-5 rounded-full bg-slate-200 text-slate-700 font-display font-bold text-xs flex items-center justify-center">3º</span>
+                    <span class="font-semibold text-sm text-slate-800">Ypiranga</span>
+                  </div>
+                  <span class="font-display font-extrabold text-xl text-slate-700">10 <span class="text-xs font-sans font-normal text-slate-500">títulos</span></span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-amber-500 rounded-full" style="width: 19.2%"></div>
+                </div>
+              </div>
+
+              <!-- 4. Botafogo-BA (7 títulos -> 7/52 = 13.5%) -->
+              <div class="px-2">
+                <div class="flex items-center justify-between mb-1">
+                  <div class="flex items-center gap-2">
+                    <span class="w-5 h-5 rounded-full bg-slate-200 text-slate-700 font-display font-bold text-xs flex items-center justify-center">4º</span>
+                    <span class="font-semibold text-sm text-slate-800">Botafogo-BA</span>
+                  </div>
+                  <span class="font-display font-extrabold text-xl text-slate-700">7 <span class="text-xs font-sans font-normal text-slate-500">títulos</span></span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-slate-400 rounded-full" style="width: 13.5%"></div>
+                </div>
+              </div>
+
+              <!-- 5. Galícia (5 títulos -> 5/52 = 9.6%) -->
+              <div class="px-2">
+                <div class="flex items-center justify-between mb-1">
+                  <div class="flex items-center gap-2">
+                    <span class="w-5 h-5 rounded-full bg-slate-200 text-slate-700 font-display font-bold text-xs flex items-center justify-center">5º</span>
+                    <span class="font-semibold text-sm text-slate-800">Galícia</span>
+                  </div>
+                  <span class="font-display font-extrabold text-xl text-slate-700">5 <span class="text-xs font-sans font-normal text-slate-500">títulos</span></span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-sky-500 rounded-full" style="width: 9.6%"></div>
+                </div>
+              </div>
+
+              <!-- Demais Clubes -->
+              <div class="pt-2 border-t border-slate-100 flex flex-wrap gap-1.5 text-xs text-slate-600">
+                <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">Fluminense de Feira: <strong>2</strong></span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">Atlético de Alagoinhas: <strong>2</strong></span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">AAB, São Salvador, Santos Dumont: <strong>2 cada</strong></span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">Outros 8 clubes: <strong>1 cada</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       2. CORRIDA HISTÓRICA DE TÍTULOS (BARRA EVOLUTIVA ANIMADA)
+       ===================================================================== -->
+  <section id="corrida" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-8 sm:mb-10 flex flex-col sm:flex-row sm:items-center gap-4">
+      <div id="crestSlotRaceHeader" class="w-14 h-16 flex items-center justify-center flex-shrink-0 drop-shadow-sm"></div>
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bahia-light text-bahia-blue text-xs font-bold uppercase tracking-wider mb-2">
+          Linha do Tempo Interativa • 1905 a 2026
+        </div>
+        <h2 class="font-display font-black text-3xl sm:text-5xl text-bahia-dark uppercase tracking-tight">
+          Corrida Histórica de Títulos
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base max-w-3xl mt-1">
+          Acompanhe edição por edição como o Bahia entrou na disputa em <strong>1931</strong>, assumiu a liderança isolada em <strong>1948</strong> e disparou rumo aos <strong>52 títulos estaduais em 2026</strong>.
+        </p>
+      </div>
+    </div>
+
+    <!-- Interactive Bar Chart Race Card -->
+    <div class="bg-white rounded-3xl shadow-card border border-slate-200/80 p-5 sm:p-7 lg:p-8">
+      <!-- Controls Row -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-5 mb-5 border-b border-slate-100">
+        <!-- Playback Buttons -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="racePlayBtn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-bahia-blue hover:bg-bahia-dark text-white font-bold text-sm transition-all shadow-sm">
+            <svg id="playIcon" class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/>
+            </svg>
+            <svg id="pauseIcon" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M5.75 3a.75.75 0 00-.75.75v12.5c0 .414.336.75.75.75h1.5a.75.75 0 00.75-.75V3.75A.75.75 0 007.25 3h-1.5zM12.75 3a.75.75 0 00-.75.75v12.5c0 .414.336.75.75.75h1.5a.75.75 0 00.75-.75V3.75a.75.75 0 00-.75-.75h-1.5z"/>
+            </svg>
+            <span id="racePlayLabel">Rever Corrida</span>
+          </button>
+
+          <button id="raceRestartBtn" type="button" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition-colors">
+            Reiniciar (1905)
+          </button>
+
+          <button id="raceJump1931Btn" type="button" class="px-4 py-2.5 rounded-xl bg-bahia-light hover:bg-blue-100 text-bahia-blue font-bold text-sm transition-colors">
+            Ir para 1931 ★
+          </button>
+        </div>
+
+        <!-- Speed Controls -->
+        <div class="flex items-center gap-1.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mr-1">Velocidade:</span>
+          <button type="button" data-speed="800" class="speed-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">0.5x</button>
+          <button type="button" data-speed="400" class="speed-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-bahia-red text-white shadow-sm transition-colors">1x (0,4s)</button>
+          <button type="button" data-speed="200" class="speed-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">2x</button>
+        </div>
+      </div>
+
+      <!-- Draggable Year Timeline Slider -->
+      <div class="mb-6">
+        <input id="raceSlider" type="range" min="0" max="122" value="122" class="race-slider" aria-label="Linha do tempo de 1905 a 2026">
+        <div class="flex justify-between text-[11px] font-bold text-slate-400 mt-1.5 px-0.5">
+          <span>1905</span>
+          <span class="text-bahia-blue">1931 (Bahia)</span>
+          <span>1950</span>
+          <span>1979 (Hepta)</span>
+          <span>2000</span>
+          <span class="text-bahia-red">2026 (52º)</span>
+        </div>
+      </div>
+
+      <!-- Race Stage: Bars + Big Year Counter -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <!-- Horizontal Animated Bars -->
+        <div id="raceBarsContainer" class="lg:col-span-8 space-y-2.5 min-h-[290px] flex flex-col justify-center">
+          <!-- Rendered dynamically by JS -->
+        </div>
+
+        <!-- Big Current Year & Edition Context -->
+        <div class="lg:col-span-4 bg-slate-50 border border-slate-200/80 rounded-2xl p-5 sm:p-6 flex flex-col justify-center items-start lg:items-end lg:text-right">
+          <span class="text-xs font-bold uppercase tracking-widest text-slate-400">Edição Atual</span>
+          <div id="raceYearDisplay" class="font-display font-black text-6xl sm:text-7xl lg:text-8xl text-bahia-dark leading-none my-1 tracking-tight">
+            2026
+          </div>
+          <div id="raceEditionBadge" class="inline-block px-3 py-1 rounded-lg bg-bahia-red text-white font-bold text-xs sm:text-sm mb-2 shadow-sm">
+            Campeão 2026: Bahia
+          </div>
+          <p id="raceMilestoneNote" class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            52º título — Bicampeão Baiano (2025–2026), abrindo +22 taças de vantagem!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       3. SEQUÊNCIAS HISTÓRICAS (CARDS INTERATIVOS)
+       ===================================================================== -->
+  <section id="sequencias" class="py-14 sm:py-20 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-8 sm:mb-10">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-50 text-bahia-red text-xs font-bold uppercase tracking-wider mb-2">
+          Dinastias do Esquadrão
+        </div>
+        <h2 class="font-display font-black text-3xl sm:text-5xl text-bahia-dark uppercase tracking-tight">
+          Sequências Históricas
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base max-w-3xl mt-1">
+          Toque nos cards abaixo para expandir cada ano e relembrar os vice-campeões das maiores séries de títulos consecutivos do Bahia no Campeonato Baiano.
+        </p>
+      </div>
+
+      <!-- Grid rendered dynamically by renderSequences() -->
+      <div id="sequencesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. EXPLORADOR E TABELA FILTRÁVEL DE CONQUISTAS (52 TÍTULOS)
+       ===================================================================== -->
+  <section id="explorador" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-8">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bahia-light text-bahia-blue text-xs font-bold uppercase tracking-wider mb-2">
+        Almanaque Completo • 1931 a 2026
+      </div>
+      <h2 class="font-display font-black text-3xl sm:text-5xl text-bahia-dark uppercase tracking-tight">
+        Explorador das 52 Conquistas
+      </h2>
+      <p class="text-slate-600 text-sm sm:text-base max-w-3xl mt-1">
+        Filtre todos os 52 títulos estaduais do Esporte Clube Bahia por década e confira os vice-campeões de cada edição.
+      </p>
+    </div>
+
+    <!-- Filter Controls Bar (Apenas busca por Década) -->
+    <div class="bg-white rounded-3xl shadow-card border border-slate-200/80 p-5 sm:p-6 mb-6">
+      <div class="flex flex-col sm:flex-row sm:items-end gap-3.5">
+        <!-- Decade Filter -->
+        <div class="flex-1 max-w-md">
+          <label for="filterDecade" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Década</label>
+          <select id="filterDecade" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-800 focus:border-bahia-blue focus:bg-white focus:outline-none">
+            <option value="ALL">Todas as décadas</option>
+            <option value="1930">Anos 1930</option>
+            <option value="1940">Anos 1940</option>
+            <option value="1950">Anos 1950</option>
+            <option value="1960">Anos 1960</option>
+            <option value="1970">Anos 1970</option>
+            <option value="1980">Anos 1980</option>
+            <option value="1990">Anos 1990</option>
+            <option value="2000">Anos 2000</option>
+            <option value="2010">Anos 2010</option>
+            <option value="2020">Anos 2020</option>
+          </select>
+        </div>
+
+        <!-- Reset Button -->
+        <div class="sm:w-auto">
+          <button id="resetFiltersBtn" type="button" class="w-full sm:w-auto py-2.5 px-5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs uppercase tracking-wider transition-colors">
+            Limpar
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-4 pt-3.5 border-t border-slate-100 flex items-center justify-between">
+        <div id="titlesCounterBadge" class="text-xs sm:text-sm font-semibold text-slate-600">
+          Exibindo <span class="text-bahia-red font-extrabold">52</span> conquistas estaduais do Bahia
+        </div>
+      </div>
+    </div>
+
+    <!-- Titles Table / Mobile Cards Container -->
+    <div class="bg-white rounded-3xl shadow-card border border-slate-200/80 overflow-hidden">
+      <!-- Desktop Table Header -->
+      <div class="hidden md:grid md:grid-cols-12 gap-4 px-6 py-3.5 bg-bahia-dark text-white text-xs font-bold uppercase tracking-wider">
+        <div class="col-span-1">#</div>
+        <div class="col-span-2">Edição</div>
+        <div class="col-span-3">Campeão</div>
+        <div class="col-span-2">Vice-Campeão</div>
+        <div class="col-span-4">Marco Histórico</div>
+      </div>
+
+      <!-- Dynamic List Body -->
+      <div id="titlesListBody" class="divide-y divide-slate-100"></div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. ARTILHEIROS TRICOLORES NO BAIANÃO
+       ===================================================================== -->
+  <section id="artilheiros" class="py-14 sm:py-20 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bahia-light text-bahia-blue text-xs font-bold uppercase tracking-wider mb-2">
+            Matadores do Esquadrão
+          </div>
+          <h2 class="font-display font-black text-3xl sm:text-5xl text-bahia-dark uppercase tracking-tight">
+            Artilheiros Tricolores no Baianão
+          </h2>
+          <p class="mt-2 inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 border border-slate-200/80 text-xs sm:text-sm font-medium text-slate-700">
+            Sem dados oficiais na história do campeonato: 1932–1934, 1936, 1937, 1952, 1954, 1958 e 1960–1963.
+          </p>
+        </div>
+
+        <!-- Search & Sort Controls -->
+        <div class="flex flex-col sm:flex-row gap-2.5 w-full md:w-auto">
+          <input id="scorerSearchInput" type="text" placeholder="Buscar artilheiro ou ano..." class="rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-medium text-slate-800 placeholder-slate-400 focus:border-bahia-blue focus:bg-white focus:outline-none sm:w-56">
+          <select id="scorerSortSelect" class="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-800 focus:border-bahia-blue focus:bg-white focus:outline-none">
+            <option value="year_desc">Mais recentes</option>
+            <option value="year_asc">Mais antigos</option>
+            <option value="goals_desc">Mais gols</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Dynamic Scorers Grid -->
+      <div id="scorersGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-bahia-dark text-white pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <div class="font-display font-black text-2xl sm:text-3xl uppercase tracking-tight">
+            Esporte Clube Bahia • <span class="text-bahia-red">Bora Bahêa!</span>
+          </div>
+          <p class="text-blue-200 text-sm mt-1 max-w-xl">
+            Almanaque interativo do Campeonato Baiano de Futebol Masculino (1905–2026). Dados históricos oficiais da Federação Bahiana de Futebol (FBF).
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 text-xs font-bold uppercase tracking-wider">
+          <a href="#topo" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors">Topo ↑</a>
+          <a href="#corrida" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors">Corrida</a>
+          <a href="#sequencias" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors">Sequências</a>
+          <a href="#explorador" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors">52 Títulos</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-blue-300/80 gap-2">
+        <span>Ninguém nos vence em vibração! • 52 Títulos Estaduais (1931–2026)</span>
+        <span>Feito com orgulho para a Nação Tricolor</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       JAVASCRIPT: DATA & INTERACTIVE MODULES
+       ===================================================================== -->
+  <script>
+    /**
+     * 1. TODAS AS EDIÇÕES DO CAMPEONATO BAIANO (1905–2026) PARA A CORRIDA HISTÓRICA
+     */
+    const ALL_EDITIONS = [
+      { year: "1905", champion: "Internacional de Cricket", note: "1ª edição do Campeonato Baiano, vencida pelo Internacional de Cricket." },
+      { year: "1906", champion: "São Salvador", note: "São Salvador conquista seu primeiro título estadual." },
+      { year: "1907", champion: "São Salvador", note: "Bicampeonato do São Salvador nos primórdios da liga." },
+      { year: "1908", champion: "Vitória", note: "Primeiro título estadual do Vitória." },
+      { year: "1909", champion: "Vitória", note: "Bicampeonato do Vitória." },
+      { year: "1910", champion: "Santos Dumont", note: "Santos Dumont vence a edição de 1910." },
+      { year: "1911", champion: "Sport Bahia", note: "Sport Bahia conquista o torneio de 1911." },
+      { year: "1912", champion: "Atlético de Salvador", note: "Atlético de Salvador é o campeão de 1912." },
+      { year: "1913", champion: "Fluminense de Salvador", note: "Fluminense de Salvador vence seu primeiro título." },
+      { year: "1914", champion: "Internacional-BA", note: "Internacional-BA conquista o campeonato de 1914." },
+      { year: "1915", champion: "Fluminense de Salvador", note: "Segundo título do Fluminense de Salvador." },
+      { year: "1916", champion: "República", note: "República conquista a edição de 1916." },
+      { year: "1917", champion: "Ypiranga", note: "Início da era vencedora do Ypiranga." },
+      { year: "1918", champion: "Ypiranga", note: "Ypiranga conquista o bicampeonato." },
+      { year: "1919", champion: "Botafogo-BA", note: "Primeiro título do Botafogo da Bahia." },
+      { year: "1920", champion: "Ypiranga", note: "Ypiranga chega a 3 títulos estaduais." },
+      { year: "1921", champion: "Ypiranga", note: "Ypiranga alcança 4 títulos e lidera o ranking da época." },
+      { year: "1922", champion: "Botafogo-BA", note: "Segundo título estadual do Botafogo-BA." },
+      { year: "1923", champion: "Botafogo-BA", note: "Bicampeonato do Botafogo-BA (3º título)." },
+      { year: "1924", champion: "AAB", note: "Associação Atlética da Bahia vence em 1924." },
+      { year: "1925", champion: "Ypiranga", note: "Ypiranga conquista seu 5º título estadual." },
+      { year: "1926", champion: "Botafogo-BA", note: "Botafogo-BA chega a 4 conquistas." },
+      { year: "1927", champion: "Bahiano de Tênis", note: "Clube Bahiano de Tênis vence em 1927." },
+      { year: "1928", champion: "Ypiranga", note: "Ypiranga soma seu 6º título estadual." },
+      { year: "1929", champion: "Ypiranga", note: "7º título do Ypiranga antes da fundação do Bahia." },
+      { year: "1930", champion: "Botafogo-BA", note: "Botafogo-BA conquista seu 5º título." },
+      { year: "1931", champion: "Bahia", note: "1º TÍTULO DO BAHIA! Logo em seu ano de fundação, o Esquadrão já levanta a taça!" },
+      { year: "1932", champion: "Ypiranga", note: "Ypiranga conquista seu 8º título estadual." },
+      { year: "1933", champion: "Bahia", note: "2º título do Bahia! O Esquadrão volta ao topo da Bahia." },
+      { year: "1934", champion: "Bahia", note: "3º título do Bahia — primeiro bicampeonato tricolor (1933–1934)." },
+      { year: "1935", champion: "Botafogo-BA", note: "Botafogo-BA chega ao 6º título." },
+      { year: "1936", champion: "Bahia", note: "4º título do Bahia! Crescimento acelerado do Tricolor." },
+      { year: "1937", champion: "Galícia", note: "Primeiro título estadual do Galícia." },
+      { year: "1938", champion: "Bahia", coChampion: "Botafogo-BA", note: "5º título do Bahia (edição dividida com o Botafogo-BA)." },
+      { year: "1939", champion: "Ypiranga", note: "Ypiranga chega a 9 títulos estaduais." },
+      { year: "1940", champion: "Bahia", note: "6º título do Bahia, consolidando-se como força dominante." },
+      { year: "1941", champion: "Galícia", note: "Galícia conquista seu 2º título." },
+      { year: "1942", champion: "Galícia", note: "Galícia chega ao 3º título." },
+      { year: "1943", champion: "Galícia", note: "Tricampeonato do Galícia (4º título)." },
+      { year: "1944", champion: "Bahia", note: "7º título do Bahia! O Esquadrão retoma a hegemonia." },
+      { year: "1945", champion: "Bahia", note: "8º título do Bahia — segundo bicampeonato tricolor (1944–1945)." },
+      { year: "1946", champion: "Guarany", note: "Guarany de Salvador vence a edição de 1946." },
+      { year: "1947", champion: "Bahia", note: "9º título do Bahia! Iguala o Ypiranga no topo do ranking estadual." },
+      { year: "1948", champion: "Bahia", note: "10º TÍTULO DO BAHIA! O Esquadrão assume a liderança isolada e nunca mais sai!" },
+      { year: "1949", champion: "Bahia", note: "11º título do Bahia — tricampeonato consecutivo (1947–1949)." },
+      { year: "1950", champion: "Bahia", note: "12º título do Bahia — primeiro Tetracampeonato da história tricolor (1947–1950)!" },
+      { year: "1951", champion: "Ypiranga", note: "Ypiranga conquista seu 10º e último título estadual." },
+      { year: "1952", champion: "Bahia", note: "13º título do Bahia! Esquadrão volta a vencer." },
+      { year: "1953", champion: "Vitória", note: "Vitória conquista seu 3º título estadual." },
+      { year: "1954", champion: "Bahia", note: "14º título do Bahia sobre o Botafogo-BA." },
+      { year: "1955", champion: "Vitória", note: "Vitória chega ao 4º título." },
+      { year: "1956", champion: "Bahia", note: "15º título do Bahia, superando o Fluminense de Feira." },
+      { year: "1957", champion: "Vitória", note: "Vitória conquista seu 5º título estadual." },
+      { year: "1958", champion: "Bahia", note: "16º título do Bahia — início do histórico Pentacampeonato!" },
+      { year: "1959", champion: "Bahia", note: "17º título do Bahia no ano da conquista da Taça Brasil!" },
+      { year: "1960", champion: "Bahia", note: "18º título do Bahia — tricampeonato consecutivo (1958–1960)." },
+      { year: "1961", champion: "Bahia", note: "19º título do Bahia — segundo Tetracampeonato da história tricolor!" },
+      { year: "1962", champion: "Bahia", note: "20º TÍTULO DO BAHIA! Primeiro Pentacampeão Baiano (1958–1962)!" },
+      { year: "1963", champion: "Fluminense de Feira", note: "Fluminense de Feira conquista o 1º título para o interior." },
+      { year: "1964", champion: "Vitória", note: "Vitória chega a 6 títulos estaduais." },
+      { year: "1965", champion: "Vitória", note: "Vitória alcança 7 títulos." },
+      { year: "1966", champion: "Leônico", note: "Leônico conquista seu título estadual." },
+      { year: "1967", champion: "Bahia", note: "21º título do Bahia! Esquadrão retoma o trono estadual." },
+      { year: "1968", champion: "Galícia", note: "Galícia conquista seu 5º título." },
+      { year: "1969", champion: "Fluminense de Feira", note: "Segundo título do Fluminense de Feira." },
+      { year: "1970", champion: "Bahia", note: "22º título do Bahia, superando o Itabuna." },
+      { year: "1971", champion: "Bahia", note: "23º título do Bahia — bicampeão baiano (1970–1971)." },
+      { year: "1972", champion: "Vitória", note: "Vitória chega a 8 títulos estaduais." },
+      { year: "1973", champion: "Bahia", note: "24º título do Bahia — começa o lendário Heptacampeonato!" },
+      { year: "1974", champion: "Bahia", note: "25º título do Bahia — bicampeão consecutivo." },
+      { year: "1975", champion: "Bahia", note: "26º título do Bahia — tricampeão consecutivo." },
+      { year: "1976", champion: "Bahia", note: "27º título do Bahia — tetracampeão consecutivo." },
+      { year: "1977", champion: "Bahia", note: "28º título do Bahia — iguala o próprio recorde com o Pentacampeonato!" },
+      { year: "1978", champion: "Bahia", note: "29º título do Bahia — HEXACAMPEÃO! Novo recorde absoluto do futebol baiano!" },
+      { year: "1979", champion: "Bahia", note: "30º TÍTULO DO BAHIA! HEPTACAMPEÃO BAIANO (1973–1979)!" },
+      { year: "1980", champion: "Vitória", note: "Vitória chega a 9 títulos estaduais." },
+      { year: "1981", champion: "Bahia", note: "31º título do Bahia — início de mais um Tetracampeonato!" },
+      { year: "1982", champion: "Bahia", note: "32º título do Bahia — bicampeão estadual." },
+      { year: "1983", champion: "Bahia", note: "33º título do Bahia — tricampeão consecutivo." },
+      { year: "1984", champion: "Bahia", note: "34º título do Bahia — Tetracampeão Baiano (1981–1984)!" },
+      { year: "1985", champion: "Vitória", note: "Vitória alcança 10 títulos estaduais." },
+      { year: "1986", champion: "Bahia", note: "35º título do Bahia, com Cláudio Adão marcando 27 gols!" },
+      { year: "1987", champion: "Bahia", note: "36º título do Bahia — bicampeão estadual." },
+      { year: "1988", champion: "Bahia", note: "37º título do Bahia — Tricampeão Baiano e Bicampeão Brasileiro!" },
+      { year: "1989", champion: "Vitória", note: "Vitória chega a 11 títulos." },
+      { year: "1990", champion: "Vitória", note: "Vitória soma 12 títulos." },
+      { year: "1991", champion: "Bahia", note: "38º título do Bahia, vencendo o Fluminense de Feira." },
+      { year: "1992", champion: "Vitória", note: "Vitória chega a 13 títulos." },
+      { year: "1993", champion: "Bahia", note: "39º título do Bahia, com Marcelo Ramos artilheiro (22 gols)." },
+      { year: "1994", champion: "Bahia", note: "40º TÍTULO DO BAHIA! Bicampeão estadual (1993–1994)!" },
+      { year: "1995", champion: "Vitória", note: "Vitória chega a 14 títulos." },
+      { year: "1996", champion: "Vitória", note: "Vitória soma 15 títulos." },
+      { year: "1997", champion: "Vitória", note: "Vitória chega a 16 títulos." },
+      { year: "1998", champion: "Bahia", note: "41º título do Bahia, com Uéslei artilheiro (17 gols)." },
+      { year: "1999", champion: "Bahia", coChampion: "Vitória", note: "42º título do Bahia (título dividido entre Bahia e Vitória; Poções vice)." },
+      { year: "2000", champion: "Vitória", note: "Vitória chega a 18 títulos." },
+      { year: "2001", champion: "Bahia", note: "43º título do Bahia no ano do bicampeonato da Copa do Nordeste!" },
+      { year: "2002", champion: "Vitória", coChampion: "Palmeiras do Nordeste", note: "Edição de 2002 com Vitória e Palmeiras do Nordeste." },
+      { year: "2003", champion: "Vitória", note: "Vitória soma 20 títulos estaduais." },
+      { year: "2004", champion: "Vitória", note: "Vitória chega a 21 títulos." },
+      { year: "2005", champion: "Vitória", note: "Vitória alcança 22 títulos." },
+      { year: "2006", champion: "Colo Colo", note: "Colo Colo de Ilhéus conquista o título estadual de 2006." },
+      { year: "2007", champion: "Vitória", note: "Vitória chega a 23 títulos." },
+      { year: "2008", champion: "Vitória", note: "Vitória soma 24 títulos." },
+      { year: "2009", champion: "Vitória", note: "Vitória chega a 25 títulos." },
+      { year: "2010", champion: "Vitória", note: "Vitória alcança 26 títulos." },
+      { year: "2011", champion: "Bahia de Feira", note: "Bahia de Feira conquista o título de 2011." },
+      { year: "2012", champion: "Bahia", note: "44º título do Bahia! O Esquadrão reconquista a hegemonia estadual." },
+      { year: "2013", champion: "Vitória", note: "Vitória chega a 27 títulos." },
+      { year: "2014", champion: "Bahia", note: "45º título do Bahia sobre o Vitória!" },
+      { year: "2015", champion: "Bahia", note: "46º título do Bahia — bicampeão estadual com goleada por 6 a 0 na Fonte Nova!" },
+      { year: "2016", champion: "Vitória", note: "Vitória chega a 28 títulos." },
+      { year: "2017", champion: "Vitória", note: "Vitória alcança 29 títulos." },
+      { year: "2018", champion: "Bahia", note: "47º título do Bahia — início do Tricampeonato na Arena Fonte Nova!" },
+      { year: "2019", champion: "Bahia", note: "48º título do Bahia — bicampeão baiano sobre o Bahia de Feira." },
+      { year: "2020", champion: "Bahia", note: "49º título do Bahia — Tricampeão Baiano (2018–2020)!" },
+      { year: "2021", champion: "Atlético de Alagoinhas", note: "Atlético de Alagoinhas conquista seu primeiro estadual." },
+      { year: "2022", champion: "Atlético de Alagoinhas", note: "Bicampeonato do Atlético de Alagoinhas." },
+      { year: "2023", champion: "Bahia", note: "50º TÍTULO DO BAHIA! O Esquadrão chega à marca histórica de meio século de taças!" },
+      { year: "2024", champion: "Vitória", note: "Vitória chega a 30 títulos estaduais." },
+      { year: "2025", champion: "Bahia", note: "51º título do Bahia, retomando a coroa estadual sobre o Vitória!" },
+      { year: "2026", champion: "Bahia", note: "52º TÍTULO DO BAHIA! Bicampeão Baiano (2025–2026), abrindo +22 taças de vantagem!" }
+    ];
+
+    /**
+     * 2. SEQUÊNCIAS HISTÓRICAS CONSECUTIVAS DO BAHIA
+     */
+    const HISTORICAL_SEQUENCES = [
+      {
+        id: "hepta",
+        badge: "Recorde Absoluto • 7 Títulos",
+        highlightColor: "bg-bahia-red text-white",
+        title: "Heptacampeonato (1973–1979)",
+        subtitle: "A maior sequência de títulos consecutivos da história do Campeonato Baiano.",
+        years: [
+          { year: "1973", runnerUp: "Atlético de Alagoinhas", note: "24º título estadual. Douglas foi o artilheiro da competição com 17 gols." },
+          { year: "1974", runnerUp: "Vitória", note: "25º título estadual, confirmando o bicampeonato consecutivo." },
+          { year: "1975", runnerUp: "Vitória", note: "26º título estadual, alcançando o tricampeonato seguido." },
+          { year: "1976", runnerUp: "Vitória", note: "27º título estadual (tetracampeão). Mickey dividiu a artilharia com 19 gols." },
+          { year: "1977", runnerUp: "Botafogo-BA", note: "28º título estadual, igualando o próprio pentacampeonato de 1958–1962." },
+          { year: "1978", runnerUp: "Leônico", note: "29º título estadual — Hexacampeão! Novo recorde absoluto do futebol baiano, com Douglas artilheiro (21 gols)." },
+          { year: "1979", runnerUp: "Vitória", note: "30º título estadual — Heptacampeão Baiano! Marca histórica jamais igualada." }
+        ]
+      },
+      {
+        id: "penta",
+        badge: "Dinastia • 5 Títulos",
+        highlightColor: "bg-bahia-blue text-white",
+        title: "Pentacampeonato (1958–1962)",
+        subtitle: "O esquadrão campeão brasileiro de 1959 dominou a Bahia por cinco anos seguidos.",
+        years: [
+          { year: "1958", runnerUp: "Vitória", note: "16º título estadual, abrindo a série vitoriosa." },
+          { year: "1959", runnerUp: "Vitória", note: "17º título estadual na temporada histórica da conquista nacional da Taça Brasil." },
+          { year: "1960", runnerUp: "Ypiranga", note: "18º título estadual, garantindo o tricampeonato consecutivo." },
+          { year: "1961", runnerUp: "Botafogo-BA", note: "19º título estadual — tetracampeão consecutivo." },
+          { year: "1962", runnerUp: "Vitória", note: "20º título estadual — primeiro clube a conquistar o Pentacampeonato Baiano." }
+        ]
+      },
+      {
+        id: "tetra-47",
+        badge: "Liderança Isolada • 4 Títulos",
+        highlightColor: "bg-bahia-light text-bahia-blue",
+        title: "Tetracampeonato (1947–1950)",
+        subtitle: "Sequência que colocou o Bahia na liderança isolada de títulos estaduais em 1948.",
+        years: [
+          { year: "1947", runnerUp: "Vitória", note: "9º título estadual, igualando o Ypiranga como maior campeão da Bahia." },
+          { year: "1948", runnerUp: "Galícia", note: "10º título estadual — Bahia assume a liderança isolada do estado! Fabrine dividiu a artilharia (13 gols)." },
+          { year: "1949", runnerUp: "Ypiranga", note: "11º título estadual — tricampeão, com Isaltino artilheiro (10 gols)." },
+          { year: "1950", runnerUp: "Vitória", note: "12º título estadual — primeiro Tetracampeonato da história do Esquadrão." }
+        ]
+      },
+      {
+        id: "tetra-81",
+        badge: "Hegemonia • 4 Títulos",
+        highlightColor: "bg-bahia-light text-bahia-blue",
+        title: "Tetracampeonato (1981–1984)",
+        subtitle: "Logo após o Hepta, o Tricolor emendou mais quatro conquistas consecutivas.",
+        years: [
+          { year: "1981", runnerUp: "Vitória", note: "31º título estadual, retomando o troféu logo no ano seguinte." },
+          { year: "1982", runnerUp: "Galícia", note: "32º título estadual, com Léo Oliveira artilheiro (19 gols)." },
+          { year: "1983", runnerUp: "Catuense", note: "33º título estadual, com Osni marcando 23 gols na artilharia." },
+          { year: "1984", runnerUp: "Leônico", note: "34º título estadual — Tetracampeão, com Osni novamente entre os artilheiros (15 gols)." }
+        ]
+      },
+      {
+        id: "tri-86",
+        badge: "Era de Ouro • 3 Títulos",
+        highlightColor: "bg-red-50 text-bahia-red",
+        title: "Tricampeonato (1986–1988)",
+        subtitle: "Três taças seguidas culminando com o Bicampeonato Brasileiro de 1988.",
+        years: [
+          { year: "1986", runnerUp: "Catuense", note: "35º título estadual, marcado pelos 27 gols de Cláudio Adão." },
+          { year: "1987", runnerUp: "Catuense", note: "36º título estadual — bicampeão consecutivo." },
+          { year: "1988", runnerUp: "Vitória", note: "37º título estadual — Tricampeão Baiano com Osmar artilheiro (19 gols)." }
+        ]
+      },
+      {
+        id: "tri-18",
+        badge: "Era Fonte Nova • 3 Títulos",
+        highlightColor: "bg-red-50 text-bahia-red",
+        title: "Tricampeonato (2018–2020)",
+        subtitle: "Três conquistas consecutivas consolidando a força tricolor na década recente.",
+        years: [
+          { year: "2018", runnerUp: "Vitória", note: "47º título estadual do Esquadrão." },
+          { year: "2019", runnerUp: "Bahia de Feira", note: "48º título estadual — bicampeão na Arena Fonte Nova." },
+          { year: "2020", runnerUp: "Atlético de Alagoinhas", note: "49º título estadual — Tricampeão Baiano (2018–2020)." }
+        ]
+      }
+    ];
+
+    /**
+     * 3. TODOS OS 52 TÍTULOS DO ESPORTE CLUBE BAHIA (1931–2026)
+     */
+    const BAHIA_TITLES = [
+      { num: 1, year: "1931", decade: "1930", runnerUp: "Ypiranga", context: "1º título estadual, conquistado logo no ano de fundação do clube." },
+      { num: 2, year: "1933", decade: "1930", runnerUp: "Ypiranga", context: "Segundo título estadual do Esquadrão." },
+      { num: 3, year: "1934", decade: "1930", runnerUp: "Energia Circular", context: "Primeiro bicampeonato consecutivo da história do Bahia (1933–1934)." },
+      { num: 4, year: "1936", decade: "1930", runnerUp: "Galícia", context: "Quarto título estadual na primeira década de existência." },
+      { num: 5, year: "1938", decade: "1930", runnerUp: "Galícia e Ypiranga", context: "Quinto título estadual (edição dividida com o Botafogo-BA)." },
+      { num: 6, year: "1940", decade: "1940", runnerUp: "Galícia", context: "Sexto título estadual; Vareta dividiu a artilharia com 10 gols." },
+      { num: 7, year: "1944", decade: "1940", runnerUp: "Galícia", context: "Sétimo título estadual; Camerino foi o artilheiro com 13 gols." },
+      { num: 8, year: "1945", decade: "1940", runnerUp: "Galícia", context: "Segundo bicampeonato consecutivo do Bahia (1944–1945)." },
+      { num: 9, year: "1947", decade: "1940", runnerUp: "Vitória", context: "Iguala o Ypiranga como maior campeão estadual (9 títulos)." },
+      { num: 10, year: "1948", decade: "1940", runnerUp: "Galícia", context: "10º título: Bahia assume a liderança isolada do Campeonato Baiano!" },
+      { num: 11, year: "1949", decade: "1940", runnerUp: "Ypiranga", context: "Primeiro tricampeonato consecutivo do Bahia; Isaltino artilheiro (10 gols)." },
+      { num: 12, year: "1950", decade: "1950", runnerUp: "Vitória", context: "Primeiro Tetracampeonato da história tricolor (1947–1950)." },
+      { num: 13, year: "1952", decade: "1950", runnerUp: "Ypiranga", context: "13º título estadual do Esquadrão." },
+      { num: 14, year: "1954", decade: "1950", runnerUp: "Botafogo-BA", context: "14º título estadual, superando o Botafogo-BA." },
+      { num: 15, year: "1956", decade: "1950", runnerUp: "Fluminense de Feira", context: "15º título estadual, na primeira final disputada por um clube do interior." },
+      { num: 16, year: "1958", decade: "1950", runnerUp: "Vitória", context: "Início da série histórica do Pentacampeonato (1958–1962)." },
+      { num: 17, year: "1959", decade: "1950", runnerUp: "Vitória", context: "Bicampeão baiano no ano da conquista nacional da Taça Brasil." },
+      { num: 18, year: "1960", decade: "1960", runnerUp: "Ypiranga", context: "Tricampeão consecutivo (1958–1960)." },
+      { num: 19, year: "1961", decade: "1960", runnerUp: "Botafogo-BA", context: "Segundo Tetracampeonato da história do Bahia." },
+      { num: 20, year: "1962", decade: "1960", runnerUp: "Vitória", context: "20º título: primeiro clube a alcançar o Pentacampeonato Baiano (1958–1962)." },
+      { num: 21, year: "1967", decade: "1960", runnerUp: "Galícia", context: "21º título estadual do Esquadrão." },
+      { num: 22, year: "1970", decade: "1970", runnerUp: "Itabuna", context: "22º título estadual, superando o Itabuna." },
+      { num: 23, year: "1971", decade: "1970", runnerUp: "Vitória", context: "Bicampeão estadual (1970–1971)." },
+      { num: 24, year: "1973", decade: "1970", runnerUp: "Atlético de Alagoinhas", context: "Início do lendário Heptacampeonato (1973–1979); Douglas artilheiro (17 gols)." },
+      { num: 25, year: "1974", decade: "1970", runnerUp: "Vitória", context: "Bicampeão consecutivo na arrancada do Hepta." },
+      { num: 26, year: "1975", decade: "1970", runnerUp: "Vitória", context: "Tricampeão consecutivo na série histórica." },
+      { num: 27, year: "1976", decade: "1970", runnerUp: "Vitória", context: "Tetracampeão consecutivo; Mickey dividiu a artilharia (19 gols)." },
+      { num: 28, year: "1977", decade: "1970", runnerUp: "Botafogo-BA", context: "Pentacampeão consecutivo, igualando o recorde de 1958–1962." },
+      { num: 29, year: "1978", decade: "1970", runnerUp: "Leônico", context: "Hexacampeão! Novo recorde absoluto de títulos seguidos; Douglas artilheiro (21 gols)." },
+      { num: 30, year: "1979", decade: "1970", runnerUp: "Vitória", context: "30º título: Heptacampeão Baiano (1973–1979), recorde histórico estadual." },
+      { num: 31, year: "1981", decade: "1980", runnerUp: "Vitória", context: "Início de mais um Tetracampeonato consecutivo (1981–1984)." },
+      { num: 32, year: "1982", decade: "1980", runnerUp: "Galícia", context: "Bicampeão estadual; Léo Oliveira foi o artilheiro (19 gols)." },
+      { num: 33, year: "1983", decade: "1980", runnerUp: "Catuense", context: "Tricampeão consecutivo; Osni artilheiro com 23 gols." },
+      { num: 34, year: "1984", decade: "1980", runnerUp: "Leônico", context: "Tetracampeão Baiano (1981–1984); Osni dividiu a artilharia (15 gols)." },
+      { num: 35, year: "1986", decade: "1980", runnerUp: "Catuense", context: "35º título estadual; Cláudio Adão atingiu o recorde de 27 gols." },
+      { num: 36, year: "1987", decade: "1980", runnerUp: "Catuense", context: "Bicampeão estadual (1986–1987)." },
+      { num: 37, year: "1988", decade: "1980", runnerUp: "Vitória", context: "Tricampeão Baiano (1986–1988) no ano do Bicampeonato Brasileiro." },
+      { num: 38, year: "1991", decade: "1990", runnerUp: "Fluminense de Feira", context: "38º título estadual; Vandick foi o artilheiro com 21 gols." },
+      { num: 39, year: "1993", decade: "1990", runnerUp: "Vitória", context: "39º título estadual; Marcelo Ramos artilheiro com 22 gols." },
+      { num: 40, year: "1994", decade: "1990", runnerUp: "Vitória", context: "40º título estadual — bicampeão baiano (1993–1994)." },
+      { num: 41, year: "1998", decade: "1990", runnerUp: "Vitória", context: "41º título estadual; Uéslei foi o artilheiro com 17 gols." },
+      { num: 42, year: "1999", decade: "1990", runnerUp: "Poções", context: "42º título estadual (título dividido entre Bahia e Vitória)." },
+      { num: 43, year: "2001", decade: "2000", runnerUp: "Juazeiro", context: "43º título estadual do Esquadrão." },
+      { num: 44, year: "2012", decade: "2010", runnerUp: "Vitória", context: "44º título estadual, encerrando jejum de uma década." },
+      { num: 45, year: "2014", decade: "2010", runnerUp: "Vitória", context: "45º título estadual do Esquadrão." },
+      { num: 46, year: "2015", decade: "2010", runnerUp: "Vitória da Conquista", context: "Bicampeão (2014–2015) com goleada por 6 a 0 na Arena Fonte Nova; Kieza artilheiro (8 gols)." },
+      { num: 47, year: "2018", decade: "2010", runnerUp: "Vitória", context: "47º título estadual, iniciando novo Tricampeonato." },
+      { num: 48, year: "2019", decade: "2010", runnerUp: "Bahia de Feira", context: "48º título estadual — bicampeão consecutivo." },
+      { num: 49, year: "2020", decade: "2020", runnerUp: "Atlético de Alagoinhas", context: "49º título estadual — Tricampeão Baiano (2018–2020)." },
+      { num: 50, year: "2023", decade: "2020", runnerUp: "Jacuipense", context: "50º título estadual! Everaldo dividiu a artilharia com Cesinha (Itabuna) com 6 gols." },
+      { num: 51, year: "2025", decade: "2020", runnerUp: "Vitória", context: "51º título estadual do Esporte Clube Bahia." },
+      { num: 52, year: "2026", decade: "2020", runnerUp: "Vitória", context: "52º título estadual — Bicampeão Baiano (2025–2026), abrindo +22 taças de vantagem!" }
+    ];
+
+    /**
+     * 4. ARTILHEIROS DO ESPORTE CLUBE BAHIA NO CAMPEONATO BAIANO
+     */
+    const TRICOLOR_SCORERS = [
+      { year: 1935, player: "Vareta", goals: 19 },
+      { year: 1938, player: "Pedro Amorim", goals: 9 },
+      { year: 1939, player: "Vareta", goals: 15 },
+      { year: 1940, player: "Vareta", goals: 10, shared: "Dividida com Vevé (Galícia)" },
+      { year: 1942, player: "Palito", goals: 11 },
+      { year: 1944, player: "Camerino", goals: 13 },
+      { year: 1948, player: "Fabrine", goals: 13, shared: "Dividida com Airton (Galícia)" },
+      { year: 1949, player: "Isaltino", goals: 10 },
+      { year: 1951, player: "Carlito", goals: 16, shared: "Dividida com Zé Maria (Vitória)" },
+      { year: 1972, player: "João Daniel", goals: 13 },
+      { year: 1973, player: "Douglas", goals: 17 },
+      { year: 1976, player: "Mickey", goals: 19, shared: "Dividida com Osni (Vitória)" },
+      { year: 1978, player: "Douglas", goals: 21 },
+      { year: 1982, player: "Léo Oliveira", goals: 19 },
+      { year: 1983, player: "Osni", goals: 23 },
+      { year: 1984, player: "Osni", goals: 15, shared: "Artilharia dividida" },
+      { year: 1986, player: "Cláudio Adão", goals: 27 },
+      { year: 1988, player: "Osmar", goals: 19 },
+      { year: 1990, player: "Marquinhos", goals: 8 },
+      { year: 1991, player: "Vandick", goals: 21 },
+      { year: 1993, player: "Marcelo Ramos", goals: 22 },
+      { year: 1998, player: "Uéslei", goals: 17 },
+      { year: 2000, player: "Uéslei", goals: 19 },
+      { year: 2005, player: "Dill", goals: 9 },
+      { year: 2015, player: "Kieza", goals: 8 },
+      { year: 2023, player: "Everaldo", goals: 6, shared: "Dividida com Cesinha (Itabuna)" }
+    ];
+
+    /**
+     * 5. ESCUDO OFICIAL DO ESPORTE CLUBE BAHIA (RENDERIZAÇÃO INSTANTÂNEA)
+     */
+    function createOfficialBahiaCrestSVG(uid) {
+      return `
+        <svg viewBox="0 0 220 250" class="w-full h-full object-contain" role="img" aria-label="Escudo Oficial do Esporte Clube Bahia">
+          <defs>
+            <path id="bahiaTextArc-${uid}" d="M 50.2,185.4 A 70.5,70.5 0 1,1 169.8,185.4" fill="none" />
+          </defs>
+
+          <!-- Duas Estrelas Amarelas (1959 e 1988) -->
+          <polygon points="73,7 77.2,19.8 90.8,19.8 79.8,27.8 84,40.6 73,32.7 62,40.6 66.2,27.8 55.2,19.8 68.8,19.8" fill="#FFD200"/>
+          <polygon points="147,7 151.2,19.8 164.8,19.8 153.8,27.8 158,40.6 147,32.7 136,40.6 140.2,27.8 129.2,19.8 142.8,19.8" fill="#FFD200"/>
+
+          <!-- Base Circular Azul Royal + Filete Branco Externo -->
+          <circle cx="110" cy="148" r="99" fill="#0069B4"/>
+          <circle cx="110" cy="148" r="96.3" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+
+          <!-- Anel Branco Externo da Faixa Tipográfica -->
+          <circle cx="110" cy="148" r="90" fill="none" stroke="#FFFFFF" stroke-width="4.2"/>
+
+          <!-- Anéis Internos Branco e Azul -->
+          <circle cx="110" cy="148" r="62" fill="none" stroke="#FFFFFF" stroke-width="4.2"/>
+          <circle cx="110" cy="148" r="58.5" fill="none" stroke="#0069B4" stroke-width="2.8"/>
+          <circle cx="110" cy="148" r="57.1" fill="#FFFFFF"/>
+
+          <!-- Texto Curvo Superior: ESPORTE CLUBE BAHIA -->
+          <text fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="15.5">
+            <textPath href="#bahiaTextArc-${uid}" startOffset="50%" text-anchor="middle" textLength="256" lengthAdjust="spacing">ESPORTE CLUBE BAHIA</textPath>
+          </text>
+
+          <!-- Pontos Brancos Laterais e Ano 1931 -->
+          <circle cx="66.4" cy="210.3" r="4.3" fill="#FFFFFF"/>
+          <text x="110" y="229.5" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="17.8" text-anchor="middle" letter-spacing="0.6">1931</text>
+          <circle cx="153.6" cy="210.3" r="4.3" fill="#FFFFFF"/>
+
+          <!-- Bandeira Ondulada de 4 Listras (Branco, Vermelho, Branco, Vermelho) -->
+          <!-- Faixa 1: Branca -->
+          <path d="M 79.5,111 C 96,105.5 122,114.5 148,109 L 149.5,125.5 C 123.5,131 97.5,122 81,127.5 Z" fill="#FFFFFF"/>
+          <!-- Faixa 2: Vermelha -->
+          <path d="M 81,127.5 C 97.5,122 123.5,131 149.5,125.5 L 151,142 C 125,147.5 99,138.5 82.5,144 Z" fill="#ED1C24"/>
+          <!-- Faixa 3: Branca -->
+          <path d="M 82.5,144 C 99,138.5 125,147.5 151,142 L 152.5,158.5 C 126.5,164 100.5,155 84,160.5 Z" fill="#FFFFFF"/>
+          <!-- Faixa 4: Vermelha -->
+          <path d="M 84,160.5 C 100.5,155 126.5,164 152.5,158.5 L 154,175 C 128,180.5 102,171.5 85.5,177 Z" fill="#ED1C24"/>
+
+          <!-- Cantão Azul Royal Superior Esquerdo -->
+          <path d="M 79.5,111 C 90,107.5 101,109.2 112.5,111.5 L 115.5,144.5 C 104,142.2 93,140.5 82.5,144 Z" fill="#0069B4"/>
+
+          <!-- Contorno Azul Royal da Bandeira -->
+          <path d="M 79.5,111 C 96,105.5 122,114.5 148,109 L 154,175 C 128,180.5 102,171.5 85.5,177 Z" fill="none" stroke="#0069B4" stroke-width="1.6" stroke-linejoin="round"/>
+
+          <!-- Círculo Branco e Mini-Bandeira Recursiva dentro do Cantão -->
+          <circle cx="97.5" cy="126.5" r="13.5" fill="#FFFFFF"/>
+          <path d="M 92.2,118.5 Q 98.5,116.8 105.8,118.5 L 106.8,132.5 Q 99.5,130.8 93.2,132.5 Z" fill="#FFFFFF" stroke="#0069B4" stroke-width="0.8"/>
+          <path d="M 92.5,122 Q 98.8,120.3 106.1,122 L 106.3,125.5 Q 99,123.8 92.7,125.5 Z" fill="#ED1C24"/>
+          <path d="M 93,129 Q 99.3,127.3 106.6,129 L 106.8,132.5 Q 99.5,130.8 93.2,132.5 Z" fill="#ED1C24"/>
+          <path d="M 92.2,118.5 Q 95.5,117.6 98.8,118.3 L 99.3,125.3 Q 96,124.6 92.7,125.5 Z" fill="#0069B4"/>
+          <circle cx="95.7" cy="121.9" r="2.1" fill="#FFFFFF"/>
+          <line x1="91.2" y1="117.8" x2="92.8" y2="137.2" stroke="#0069B4" stroke-width="1.4" stroke-linecap="round"/>
+
+          <!-- Mastro Azul Inclinado à Esquerda com Contorno Branco -->
+          <polygon points="73.5,111 80,110.2 88.8,205 82.3,205.8" fill="#0069B4" stroke="#FFFFFF" stroke-width="1.9" stroke-linejoin="round"/>
+        </svg>
+      `;
+    }
+
+    function renderOfficialBahiaCrests() {
+      const officialCrestUrl = "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/nIdbR6qIUDyZUBO9vojSPw_500x500.png";
+      const slotIds = ["crestSlotNav", "crestSlotHero", "crestSlotRank", "crestSlotRaceHeader"];
+      slotIds.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.innerHTML = `<img src="${officialCrestUrl}" alt="Escudo Oficial do Esporte Clube Bahia" class="w-full h-full object-contain" onerror="this.parentElement.innerHTML = createOfficialBahiaCrestSVG('${id}')">`;
+        }
+      });
+    }
+
+    /**
+     * 6. MÓDULO: CORRIDA HISTÓRICA DE TÍTULOS (BAR CHART RACE 1905 - 2026)
+     */
+    const CLUB_STYLES = {
+      "Bahia": { label: "Esporte Clube Bahia", color: "bg-bahia-blue", text: "text-bahia-dark font-extrabold", badge: "bg-bahia-red text-white" },
+      "Vitória": { label: "Vitória", color: "bg-slate-600", text: "text-slate-800 font-semibold", badge: "bg-slate-200 text-slate-800" },
+      "Ypiranga": { label: "Ypiranga", color: "bg-amber-500", text: "text-slate-800 font-semibold", badge: "bg-amber-100 text-amber-900" },
+      "Botafogo-BA": { label: "Botafogo-BA", color: "bg-slate-400", text: "text-slate-700 font-semibold", badge: "bg-slate-100 text-slate-700" },
+      "Galícia": { label: "Galícia", color: "bg-sky-500", text: "text-slate-700 font-semibold", badge: "bg-sky-100 text-sky-900" },
+      "Fluminense de Salvador": { label: "Fluminense (SSA)", color: "bg-emerald-500", text: "text-slate-700 font-medium", badge: "bg-emerald-50 text-emerald-800" },
+      "São Salvador": { label: "São Salvador", color: "bg-indigo-400", text: "text-slate-700 font-medium", badge: "bg-indigo-50 text-indigo-800" },
+      "Fluminense de Feira": { label: "Fluminense de Feira", color: "bg-teal-500", text: "text-slate-700 font-medium", badge: "bg-teal-50 text-teal-800" },
+      "Atlético de Alagoinhas": { label: "Atlético de Alagoinhas", color: "bg-orange-500", text: "text-slate-700 font-medium", badge: "bg-orange-50 text-orange-800" }
+    };
+
+    // Pré-calcula o acumulado de títulos até cada índice de ALL_EDITIONS
+    const CUMULATIVE_SNAPSHOTS = (() => {
+      const counts = {};
+      return ALL_EDITIONS.map((ed) => {
+        counts[ed.champion] = (counts[ed.champion] || 0) + 1;
+        if (ed.coChampion) {
+          counts[ed.coChampion] = (counts[ed.coChampion] || 0) + 1;
+        }
+        const ranking = Object.entries(counts)
+          .map(([club, titles]) => ({ club, titles }))
+          .sort((a, b) => {
+            if (b.titles !== a.titles) return b.titles - a.titles;
+            if (a.club === "Bahia") return -1;
+            if (b.club === "Bahia") return 1;
+            return a.club.localeCompare(b.club);
+          });
+        return {
+          edition: ed,
+          ranking
+        };
+      });
+    })();
+
+    let raceCurrentIndex = CUMULATIVE_SNAPSHOTS.length - 1;
+    let raceIntervalId = null;
+    let raceSpeedMs = 400;
+
+    function updateRaceUI(index) {
+      const safeIndex = Math.max(0, Math.min(CUMULATIVE_SNAPSHOTS.length - 1, index));
+      raceCurrentIndex = safeIndex;
+
+      const snapshot = CUMULATIVE_SNAPSHOTS[safeIndex];
+      const { edition, ranking } = snapshot;
+
+      const slider = document.getElementById("raceSlider");
+      const yearDisplay = document.getElementById("raceYearDisplay");
+      const editionBadge = document.getElementById("raceEditionBadge");
+      const milestoneNote = document.getElementById("raceMilestoneNote");
+      const barsContainer = document.getElementById("raceBarsContainer");
+
+      if (slider) slider.value = String(safeIndex);
+      if (yearDisplay) yearDisplay.textContent = edition.year;
+
+      if (editionBadge) {
+        const champLabel = edition.coChampion
+          ? `${edition.champion} e ${edition.coChampion}`
+          : edition.champion;
+        editionBadge.textContent = `Campeão ${edition.year}: ${champLabel}`;
+        if (edition.champion === "Bahia" || edition.coChampion === "Bahia") {
+          editionBadge.className = "inline-block px-3 py-1 rounded-lg bg-bahia-red text-white font-bold text-xs sm:text-sm mb-2 shadow-sm";
+        } else {
+          editionBadge.className = "inline-block px-3 py-1 rounded-lg bg-slate-700 text-white font-bold text-xs sm:text-sm mb-2 shadow-sm";
+        }
+      }
+
+      if (milestoneNote) {
+        milestoneNote.textContent = edition.note;
+      }
+
+      if (barsContainer) {
+        const topClubs = ranking.slice(0, 6);
+        const maxTitles = Math.max(1, topClubs[0]?.titles || 1);
+
+        barsContainer.innerHTML = topClubs
+          .map((item, pos) => {
+            const style = CLUB_STYLES[item.club] || {
+              label: item.club,
+              color: "bg-slate-400",
+              text: "text-slate-700 font-medium",
+              badge: "bg-slate-100 text-slate-700"
+            };
+            const isBahia = item.club === "Bahia";
+            const pct = Math.max(6, Math.round((item.titles / maxTitles) * 100));
+
+            return `
+              <div class="race-row p-2.5 rounded-2xl ${isBahia ? "bg-bahia-light/90 border border-bahia-blue/30 shadow-sm" : "bg-slate-50 border border-slate-100"}">
+                <div class="flex items-center justify-between text-xs sm:text-sm mb-1.5">
+                  <div class="flex items-center gap-2 min-w-0">
+                    <span class="w-5 h-5 rounded-full ${isBahia ? "bg-bahia-blue text-white" : "bg-slate-200 text-slate-700"} font-display font-bold text-xs flex items-center justify-center flex-shrink-0">
+                      ${pos + 1}º
+                    </span>
+                    <span class="${style.text} truncate">${style.label}</span>
+                  </div>
+                  <span class="font-display font-black text-lg sm:text-xl ${isBahia ? "text-bahia-red" : "text-slate-700"} flex-shrink-0 ml-2">
+                    ${item.titles} <span class="text-[11px] font-sans font-semibold text-slate-500">${item.titles === 1 ? "título" : "títulos"}</span>
+                  </span>
+                </div>
+                <div class="w-full h-3 bg-slate-200/80 rounded-full overflow-hidden">
+                  <div class="race-bar-fill h-full ${isBahia ? "bg-gradient-to-r from-bahia-blue to-bahia-red" : style.color} rounded-full" style="width: ${pct}%"></div>
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+      }
+    }
+
+    function setRacePlayingState(isPlaying) {
+      const playIcon = document.getElementById("playIcon");
+      const pauseIcon = document.getElementById("pauseIcon");
+      const playLabel = document.getElementById("racePlayLabel");
+
+      if (playIcon && pauseIcon) {
+        playIcon.classList.toggle("hidden", isPlaying);
+        pauseIcon.classList.toggle("hidden", !isPlaying);
+      }
+      if (playLabel) {
+        if (isPlaying) {
+          playLabel.textContent = "Pausar";
+        } else if (raceCurrentIndex >= CUMULATIVE_SNAPSHOTS.length - 1) {
+          playLabel.textContent = "Rever Corrida";
+        } else {
+          playLabel.textContent = "Continuar";
+        }
+      }
+    }
+
+    function stopRace() {
+      if (raceIntervalId !== null) {
+        clearInterval(raceIntervalId);
+        raceIntervalId = null;
+      }
+      setRacePlayingState(false);
+    }
+
+    function startRace() {
+      stopRace();
+      if (raceCurrentIndex >= CUMULATIVE_SNAPSHOTS.length - 1) {
+        updateRaceUI(0);
+      }
+      setRacePlayingState(true);
+      raceIntervalId = setInterval(() => {
+        if (raceCurrentIndex < CUMULATIVE_SNAPSHOTS.length - 1) {
+          updateRaceUI(raceCurrentIndex + 1);
+        } else {
+          stopRace();
+        }
+      }, raceSpeedMs);
+    }
+
+    /**
+     * 7. MÓDULO: SEQUÊNCIAS HISTÓRICAS (CARDS INTERATIVOS)
+     */
+    function renderSequences() {
+      const grid = document.getElementById("sequencesGrid");
+      if (!grid) return;
+
+      grid.innerHTML = HISTORICAL_SEQUENCES.map((seq, idx) => {
+        const isDefaultOpen = idx === 0;
+        const yearsMarkup = seq.years
+          .map(
+            (y) => `
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 text-xs">
+                <div class="flex items-center justify-between font-bold text-bahia-dark mb-1">
+                  <span class="font-display text-base text-bahia-red">${y.year}</span>
+                  <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-600">Vice: ${y.runnerUp}</span>
+                </div>
+                <p class="text-slate-600 leading-relaxed">${y.note}</p>
+              </div>
+            `
+          )
+          .join("");
+
+        return `
+          <article class="rounded-3xl border border-slate-200/90 bg-white shadow-card hover:shadow-card-hover transition-all overflow-hidden flex flex-col">
+            <button
+              type="button"
+              data-seq-toggle="${seq.id}"
+              aria-expanded="${isDefaultOpen ? "true" : "false"}"
+              class="w-full text-left p-6 focus:outline-none group">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider ${seq.highlightColor}">
+                  ${seq.badge}
+                </span>
+                <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-bahia-light text-slate-600 group-hover:text-bahia-blue flex items-center justify-center transition-transform duration-200 ${isDefaultOpen ? "rotate-180" : ""}" data-seq-chevron="${seq.id}">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M19 9l-7 7-7-7"/>
+                  </svg>
+                </span>
+              </div>
+              <h3 class="font-display font-black text-2xl sm:text-3xl text-bahia-dark uppercase tracking-tight group-hover:text-bahia-blue transition-colors">
+                ${seq.title}
+              </h3>
+              <p class="text-slate-600 text-sm mt-1.5 leading-relaxed">
+                ${seq.subtitle}
+              </p>
+              <div class="mt-4 text-xs font-bold text-bahia-blue uppercase tracking-wider">
+                ${isDefaultOpen ? "Ocultar detalhes ano a ano" : "Ver detalhes ano a ano"}
+              </div>
+            </button>
+
+            <div id="seq-body-${seq.id}" class="${isDefaultOpen ? "" : "hidden"} px-6 pb-6 pt-1 space-y-2.5 border-t border-slate-100">
+              ${yearsMarkup}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-seq-toggle]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const seqId = btn.getAttribute("data-seq-toggle");
+          const body = document.getElementById(`seq-body-${seqId}`);
+          const chevron = grid.querySelector(`[data-seq-chevron="${seqId}"]`);
+          const hint = btn.querySelector("div:last-child");
+          if (!body) return;
+
+          const willOpen = body.classList.contains("hidden");
+          body.classList.toggle("hidden", !willOpen);
+          btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+          if (chevron) chevron.classList.toggle("rotate-180", willOpen);
+          if (hint) {
+            hint.textContent = willOpen ? "Ocultar detalhes ano a ano" : "Ver detalhes ano a ano";
+          }
+        });
+      });
+    }
+
+    /**
+     * 8. MÓDULO: EXPLORADOR E TABELA FILTRÁVEL DE CONQUISTAS (52 TÍTULOS)
+     */
+    function renderTitles() {
+      const decadeSelect = document.getElementById("filterDecade");
+      const listBody = document.getElementById("titlesListBody");
+      const counterBadge = document.getElementById("titlesCounterBadge");
+      if (!listBody) return;
+
+      const selectedDecade = decadeSelect ? decadeSelect.value : "ALL";
+      const filtered = BAHIA_TITLES.filter((item) => {
+        if (selectedDecade === "ALL") return true;
+        return item.decade === selectedDecade;
+      });
+
+      if (counterBadge) {
+        counterBadge.innerHTML = `Exibindo <span class="text-bahia-red font-extrabold">${filtered.length}</span> ${filtered.length === 1 ? "conquista estadual" : "conquistas estaduais"} do Bahia`;
+      }
+
+      if (filtered.length === 0) {
+        listBody.innerHTML = `
+          <div class="p-8 text-center text-slate-500 text-sm">
+            Nenhuma conquista encontrada para o filtro selecionado.
+          </div>
+        `;
+        return;
+      }
+
+      listBody.innerHTML = filtered
+        .map(
+          (t) => `
+            <div class="p-4 sm:px-6 sm:py-4 hover:bg-bahia-light/40 transition-colors">
+              <!-- Desktop Row -->
+              <div class="hidden md:grid md:grid-cols-12 gap-4 items-center text-sm">
+                <div class="col-span-1 font-display font-black text-lg text-bahia-blue">${t.num}º</div>
+                <div class="col-span-2">
+                  <span class="inline-block px-2.5 py-1 rounded-lg bg-bahia-dark text-white font-display font-extrabold text-base tracking-wide">
+                    ${t.year}
+                  </span>
+                </div>
+                <div class="col-span-3 font-bold text-slate-900 flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-bahia-red"></span>
+                  Esporte Clube Bahia
+                </div>
+                <div class="col-span-2 font-semibold text-slate-700">${t.runnerUp}</div>
+                <div class="col-span-4 text-xs text-slate-600 leading-relaxed">${t.context}</div>
+              </div>
+
+              <!-- Mobile Card -->
+              <div class="md:hidden space-y-2">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="px-2.5 py-0.5 rounded-md bg-bahia-blue text-white font-display font-black text-sm">${t.num}º Título</span>
+                    <span class="font-display font-black text-xl text-bahia-dark">${t.year}</span>
+                  </div>
+                  <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">
+                    Vice: ${t.runnerUp}
+                  </span>
+                </div>
+                <p class="text-xs text-slate-600 leading-relaxed">${t.context}</p>
+              </div>
+            </div>
+          `
+        )
+        .join("");
+    }
+
+    /**
+     * 9. MÓDULO: ARTILHEIROS TRICOLORES NO BAIANÃO
+     */
+    function renderScorers() {
+      const searchInput = document.getElementById("scorerSearchInput");
+      const sortSelect = document.getElementById("scorerSortSelect");
+      const grid = document.getElementById("scorersGrid");
+      if (!grid) return;
+
+      const query = (searchInput ? searchInput.value : "").trim().toLowerCase();
+      const sortBy = sortSelect ? sortSelect.value : "year_desc";
+
+      let list = TRICOLOR_SCORERS.filter((s) => {
+        if (!query) return true;
+        return (
+          s.player.toLowerCase().includes(query) ||
+          String(s.year).includes(query) ||
+          (s.shared && s.shared.toLowerCase().includes(query))
+        );
+      });
+
+      list = [...list].sort((a, b) => {
+        if (sortBy === "year_asc") return a.year - b.year;
+        if (sortBy === "goals_desc") return b.goals - a.goals || b.year - a.year;
+        return b.year - a.year;
+      });
+
+      if (list.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full p-8 text-center rounded-2xl bg-slate-50 border border-slate-200 text-slate-500 text-sm">
+            Nenhum artilheiro encontrado para "${query}".
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = list
+        .map((s) => {
+          const isRecord = s.goals >= 27;
+          return `
+            <div class="p-5 rounded-2xl border ${isRecord ? "border-bahia-red bg-red-50/30" : "border-slate-200/90 bg-slate-50/70"} hover:bg-white hover:shadow-card transition-all flex items-center justify-between gap-4">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2 mb-1">
+                  <span class="px-2.5 py-0.5 rounded-md bg-bahia-dark text-white font-display font-bold text-sm">
+                    ${s.year}
+                  </span>
+                  ${isRecord ? '<span class="px-2 py-0.5 rounded-md bg-bahia-red text-white text-[10px] font-extrabold uppercase tracking-wider">Recorde do Clube</span>' : ""}
+                </div>
+                <h3 class="font-bold text-base sm:text-lg text-slate-900 truncate">${s.player}</h3>
+                ${
+                  s.shared
+                    ? `<p class="text-xs font-medium text-bahia-blue mt-0.5">${s.shared}</p>`
+                    : `<p class="text-xs text-slate-500 mt-0.5">Artilheiro isolado • Bahia</p>`
+                }
+              </div>
+
+              <div class="text-right flex-shrink-0 bg-white px-3.5 py-2 rounded-xl border border-slate-200/80 shadow-sm">
+                <div class="font-display font-black text-3xl text-bahia-red leading-none">${s.goals}</div>
+                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-500 mt-0.5">gols</div>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    /**
+     * 10. INICIALIZAÇÃO GERAL E EVENT LISTENERS
+     */
+    document.addEventListener("DOMContentLoaded", () => {
+      try {
+        // Menu Mobile
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const menuIconOpen = document.getElementById("menuIconOpen");
+        const menuIconClose = document.getElementById("menuIconClose");
+
+        if (mobileMenuBtn && mobileMenu) {
+          mobileMenuBtn.addEventListener("click", () => {
+            const isHidden = mobileMenu.classList.contains("hidden");
+            mobileMenu.classList.toggle("hidden", !isHidden);
+            if (menuIconOpen) menuIconOpen.classList.toggle("hidden", isHidden);
+            if (menuIconClose) menuIconClose.classList.toggle("hidden", !isHidden);
+          });
+
+          document.querySelectorAll(".mobile-link").forEach((link) => {
+            link.addEventListener("click", () => {
+              mobileMenu.classList.add("hidden");
+              if (menuIconOpen) menuIconOpen.classList.remove("hidden");
+              if (menuIconClose) menuIconClose.classList.add("hidden");
+            });
+          });
+        }
+
+        // Renderização instantânea do Escudo Oficial do Bahia
+        renderOfficialBahiaCrests();
+
+        // Corrida Histórica de Títulos
+        const raceSlider = document.getElementById("raceSlider");
+        if (raceSlider) {
+          raceSlider.max = String(CUMULATIVE_SNAPSHOTS.length - 1);
+          raceSlider.value = String(CUMULATIVE_SNAPSHOTS.length - 1);
+          raceSlider.addEventListener("input", (e) => {
+            stopRace();
+            updateRaceUI(Number(e.target.value));
+          });
+        }
+
+        const racePlayBtn = document.getElementById("racePlayBtn");
+        if (racePlayBtn) {
+          racePlayBtn.addEventListener("click", () => {
+            if (raceIntervalId !== null) {
+              stopRace();
+            } else {
+              startRace();
+            }
+          });
+        }
+
+        const raceRestartBtn = document.getElementById("raceRestartBtn");
+        if (raceRestartBtn) {
+          raceRestartBtn.addEventListener("click", () => {
+            stopRace();
+            updateRaceUI(0);
+          });
+        }
+
+        const raceJump1931Btn = document.getElementById("raceJump1931Btn");
+        if (raceJump1931Btn) {
+          raceJump1931Btn.addEventListener("click", () => {
+            stopRace();
+            const idx1931 = CUMULATIVE_SNAPSHOTS.findIndex((s) => s.edition.year === "1931");
+            updateRaceUI(idx1931 >= 0 ? idx1931 : 0);
+          });
+        }
+
+        document.querySelectorAll(".speed-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const speed = Number(btn.getAttribute("data-speed")) || 400;
+            raceSpeedMs = speed;
+            document.querySelectorAll(".speed-btn").forEach((b) => {
+              b.className = "speed-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors";
+            });
+            btn.className = "speed-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-bahia-red text-white shadow-sm transition-colors";
+            if (raceIntervalId !== null) {
+              startRace();
+            }
+          });
+        });
+
+        updateRaceUI(CUMULATIVE_SNAPSHOTS.length - 1);
+
+        // Sequências Históricas
+        renderSequences();
+
+        // Explorador das 52 Conquistas
+        const filterDecade = document.getElementById("filterDecade");
+        const resetFiltersBtn = document.getElementById("resetFiltersBtn");
+        if (filterDecade) {
+          filterDecade.addEventListener("change", renderTitles);
+        }
+        if (resetFiltersBtn && filterDecade) {
+          resetFiltersBtn.addEventListener("click", () => {
+            filterDecade.value = "ALL";
+            renderTitles();
+          });
+        }
+        renderTitles();
+
+        // Artilheiros Tricolores
+        const scorerSearchInput = document.getElementById("scorerSearchInput");
+        const scorerSortSelect = document.getElementById("scorerSortSelect");
+        if (scorerSearchInput) {
+          scorerSearchInput.addEventListener("input", renderScorers);
+        }
+        if (scorerSortSelect) {
+          scorerSortSelect.addEventListener("change", renderScorers);
+        }
+        renderScorers();
+      } catch (error) {
+        console.error("Erro ao inicializar a página do Esporte Clube Bahia:", error);
+      }
+    });
+  </script>
+</body>
+</html>
