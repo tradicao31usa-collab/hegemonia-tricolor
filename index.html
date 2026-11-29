@@ -327,8 +327,9 @@
               <div class="pt-2 border-t border-slate-100 flex flex-wrap gap-1.5 text-xs text-slate-600">
                 <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">Fluminense de Feira: <strong>2</strong></span>
                 <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">Atlético de Alagoinhas: <strong>2</strong></span>
-                <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">AAB, São Salvador, Santos Dumont: <strong>2 cada</strong></span>
-                <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">Outros 8 clubes: <strong>1 cada</strong></span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">São Salvador: <strong>2</strong></span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">Santos Dumont: <strong>2</strong></span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-100 font-medium">1 título (9 clubes): <strong>AAB, Clube Internacional de Cricket, Sport Club Bahia, Sport Club Victória (1908), Atlético FC (1912), Sul América, Guarany, Bahiano de Tênis e Colo-Colo</strong></span>
               </div>
             </div>
           </div>
@@ -1042,7 +1043,7 @@
       }
 
       if (barsContainer) {
-        const topClubs = ranking.slice(0, 6);
+        const topClubs = ranking.filter((item, idx) => idx < 6 || item.titles >= 2);
         const maxTitles = 52;
 
         barsContainer.innerHTML = topClubs
